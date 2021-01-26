@@ -1,0 +1,96 @@
+## GreedyCraft Installation Guide
+First, **DO NOT USE** the new curseforge launcher to install this modpack because it's currently unstable and when importing a very large modpack like this it either freezes or crashes.
+
+Instead, we use **MultiMC** to install the modpack. It can be downloaded here: https://multimc.org/ 
+Both release and development versions should be ok.
+
+Open your MultiMC, set up the launcher, select the language etc, until you come to this interface:
+![Imgur](https://imgur.com/eFidUKS.png)
+Now simply **Drag** the zip file you just downloaded into this window to start installing. (or you can also click Add Instance -> import from zip)
+The installing can take **10-30 minutes**, depending on your network condition. It may be stuck on "resolving mod ids" for a long time but eventually it will progress forward.
+> Note: if you encounter an error with message `failed to commit instance even after multiple retries. it is being blocked by something` at the end of the installation, you don't have to try again, go to the instance folder, click on the folder beginning with `_temp `something (can't remember the exact name but if you find a folder with temp in its name just click on it), now find the folder with the most recent modification date (most probably you will only see one folder, that's it, copy it out of the _temp folder and rename it to GreedyCraft. Then open your MultiMC again and you should be able to see it. Don't forget to delete the _temp folder afterwards.
+
+### Now it's the most important step: 
+After the steps above you should see an icon with name "GreedyCraft-(version)" in your MultiMC. Don't directly start the game, right click on it and select `Edit Instance`, go to `Settings` in the sidebar and check the checkboxes before `Java Installation`, `Memory` and `Java arguments`.
+Now do these things:
+* Click on `Auto Detect`	 under Java Installation and select your most recent **Java 8** version. **Note: Only Hotspot Java 8 (starting with 1.8.0_) is supported for the modpack. Higher Java versions and other implementations such as OpenJ9 are known to cause issues. Also only 64 bit Java is supported.**
+Currently the latest Java 8 is `1.8.0_281`, if you can't find this version, go to https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html and download it. For windows click on [jdk-8u281-windows-x64.exe](https://www.oracle.com/webapps/redirect/signon?nexturl=https://download.oracle.com/otn/java/jdk/8u281-b09/89d678f2be164786b292527658ca1605/jdk-8u281-windows-x64.exe). After installation, reboot computer and select this version in MultiMC.
+* Allocate memory to the modpack. It's recommended to set the maximum allocation to be equal to minimum allocation. **Note: You should never allocate all of your physical memory to the modpack because it might then try to use memory occupied by other system apps and then crash the game.**
+For how much memory to allocate, see this list:
+* **24GB or more** physical RAM - Allocate `16GB`
+* **16GB** physical RAM - Allocate `10GB`
+* **12GB** physical RAM - Allocate `8GB`
+* **10GB** physical RAM - Allocate `7GB`
+* **8GB** physical RAM - You probably can't play, but if you want to have a try anyway, allocate `6.5-7GB`
+
+**Note: 1GB = 1024MB**. *if it suggests you to allocate 10GB you should put `10240` in both of min and max boxes.*
+
+> How to view physical memory on your computer: 
+> >**Step 1**: Click “Start” Begin by clicking on the “Start” menu, located in the bottom left of your screen. 
+>>**Step 2**: Find “About Your PC” Next, type “About Your PC” and press enter when the correct result appears. 
+>>**Step 3**: Navigate to “Device Specifications” A window should appear called, “About.” Scroll down using the navigation bar on the right side of the window until you see a section titled, “Device Specifications.” 
+>>**Step 4**: Find out how much RAM you have Look for a line titled, “Installed RAM.” This will tell you how much RAM your PC currently has installed.
+* Then, **fill out your Java arguments**. This set of JVM arguments are designed for this modpack, so paste them into the box below `Java arguments` (make sure you copied all of them): 
+```
+-Xss4M -XX:+AggressiveOpts -XX:+UseConcMarkSweepGC -XX:+UseParNewGC -XX:+CMSConcurrentMTEnabled -XX:ParallelGCThreads=8 -Dsun.rmi.dgc.server.gcInterval=1800000 -XX:+UnlockExperimentalVMOptions -XX:+ExplicitGCInvokesConcurrent -XX:MaxGCPauseMillis=50 -XX:+AlwaysPreTouch -XX:+UseStringDeduplication -Dfml.ignorePatchDiscrepancies=true -Dfml.ignoreInvalidMinecraftCertificates=true -XX:-OmitStackTraceInFastThrow -XX:+OptimizeStringConcat -XX:+UseAdaptiveGCBoundary -XX:NewRatio=3 -Dfml.readTimeout=90 -XX:+UseFastAccessorMethods -XX:CMSInitiatingOccupancyFraction=75 -XX:+CMSScavengeBeforeRemark -XX:+UseCMSInitiatingOccupancyOnly
+```
+Note: not using these arguments might make your game very laggy, or run out of memory.
+It is also recommended to set the window size of the game to your monitor's resolution. Click on the `Game windows` tag on the top and check `Start Minecraft maximized`. Also set the Windows height and width to match your screen. (usually 1920 * 1080)
+
+#### Now that's it! 
+If you have 12GB RAM and above, you can now launch the instance and play! 
+The first run will take longer because MultiMC will download library files from Mojang. Also ModDirector will automatically download Optifine and some other mods not hosted on curseforge. 
+> If the moddirector somehow fails to download (game crashes before 
+the Mojang logo shows up), try to go to these two sites, download the mods and put them into the mods folder. Then moddirector should not attempt to download mods.
+https://optifine.net/adloadx?f=OptiFine_1.12.2_HD_U_G5.jar
+https://github.com/djpadbit/Sound-Physics/releases/tag/1.0.10-1 (select the [Sound-Physics-1.12.2-1.0.10-1.jar](https://github.com/djpadbit/Sound-Physics/releases/download/1.0.10-1/Sound-Physics-1.12.2-1.0.10-1.jar))
+
+### If you have less than 12GB RAM
+#### OR your game crashes to your desktop during loading or normal gameplay (If you game crashes directly and don't show up a VanillaFix crash screen, it's because your game runs out of memory)
+### Try these steps!
+* First, allocate more virtual memory. You just google "How to add virtual memory on (your system)" and find out how to do it. It's recommended to set 8GB of virtual memory if you have enough disk space. Also set up your virtual memory on an SSD so that it's faster.
+* Restart your computer (this is sometimes mandatory), then close all other processes that are not necessary to run the game (including overwolf and curseforge launcher if you have one because they eat a lot of memory). Don't have a browser or something running when you start the game. You can also try using a memory cleaning software.
+* **If above methods don't work for you**, turn off shaders before the game starts. This modpack has shaders enabled by default and some PCs just can't handle it. An easy way is to just remove the shaders folder. But it's suggested to go to instances/GreedyCraft/minecraft (your modpack instance folder), find `optionsshaders.txt` , find `shaderPack=` and clear everything in the same line after the equal mark.
+* Try to allocate less memory to the modpack. If your system occupies too much memory the above RAM allocation recommendations might not work for you. Go to the place where you set the RAM allocation and decrease both min and max values with a step of 512M, if it still doesn't work decrease again.
+
+## FAQs
+
+### I can finally play the game but it's very laggy!
+* If you play on a gaming laptop, you probably didn't run the game on your dedicated GPU. Open F3 debug screen and you might see your crappy Intel integrated graphics on the top right instead of your powerful GTX or RTX series. Visit [this link](https://windowsreport.com/minecraft-not-using-gpu/) for how you can make sure Minecraft runs on the correct GPU.
+* Press R and select `Clean Memory`, this might speed things up.
+* Use `/purge` command to clean ground items.
+* If there are too many entities the game will lag for sure. There's an item that you can use to clear all entities on the top right of the quest menu. Back up your game before using!
+* Try turning off shaders if you don't have a good enough graphic card. Turning off shaders in-game might cause the game to freeze. It's recommended to close the game, use above methods (under the title `If you have less than 12GB RAM`) to remove shaders outside the game, and then restart the game.
+* Uninstall resource packs. Make sure to only uninstall resource packs starting with "Default Improved" because all other resource packs don't significantly affect performance and are necessary for an immersive game play.
+* Descrease your render distance. This increases a lot of FPS but makes exploration less fun.
+* Although it's not recommended, you can set the overall graphics from `fancy` to `fast` if your PC still can't handle it. This makes you able to X-ray through leaves because leaves are solid blocks now but can still be walked into, please don't abuse it.
+
+### Some blocks disappear when I view them from a certain angle!
+* Your graphic card probably is not compatible with the Vertex Buffer Objects (VBOs). To fix this, go to your video settings and set `useVBOs` to off.
+* If the problem persists, go to video settings -> performance and set `Render Regions` to off.
+* The game optimizes rendering of certain tiles and entities so that they aren't rendered when you can't see them. if they disappear when you can still see them, go to Mod settings -> Entity Culling and increase the difference values.
+
+### I need help on how to progress in the game!
+* When first joining a world you are given a modpack guide book. Read it carefully because most problems you might ask are written on it.
+* Join our [discord](https://discord.gg/qYacV8KCck) for help and discussion.
+
+### I need help on a specific mod or item!
+* Make use of your search engine. You can look for tutorial videos on the Internet, or look up the mod's wiki if there is one. Note that some recipes might have changed in this modpack, use JEI for the correct recipe.
+* Make use of JEI to look up recipes. Press U when hovering your mouse over an item to see its usage and P to see its recipe. 
+* If something has fundamentally changed it should be documented in the modpack guide book, look it up for details.
+
+### My game keeps crashing!
+* If the game crashes directly to your desktop and does not show any "Oops GreedyCraft has crashed" screen:  The solution is written above, under the "Try these steps!" title.
+* If you encounter a crash every time you try to join a specific save file, you can restore its backup. (Click on `backups` in the world selection menu)
+* If you find a crash that can be reproduced by performing a specific set of actions, please report the issue on [GitHub.](https://github.com/TCreopargh/GreedyCraft/tree/curseforge/scripts)
+
+### Help! My modpack takes way too long to load / it stucks when loading and is not responding
+Normally the modpack takes **10-20 mins** to load, depending on your  computer's specs. You can actually tell the problem by looking at where the progress bar stucks.
+**Stuck before 80%**: There is a few places where the progress bar will stuck for a few minutes, this is normal. But if it doesn't progress after 7 minutes, it might because a mod is checking for update and your network is blocked. If this happens restart the game.
+**Stuck after 80%, or more specifically at around 95%**: You don't have enough RAM for the game to load so it has to garbage collect every time it loads a small bit of data, which makes the progress extremely slowly or don't move at all. Increase your memory allocation, also increase your virtual memory and try again.
+**Stuck at 100% or the black screen after 100%**: Your computer has a connection problem with Mojang services. If you're on windows, try to close the game until a window pops up saying the app is not responding. Click on "Check for a solution" and it should be fixed. If it didn't, restart the game. If the problem still persists, disconnect your computer from Internet and play this game, because Mojang services are probably down.
+**Help! I still get memory issues even though I tried all fixes above**: If you don't have more than 16GB of RAM, try to install more RAM on your computer. If you have more than 16GB of RAM and still get crashes no matter what, consider reinstalling your system.
+> Hint
+> A reboot fixes 90% of problems
+> A system reinstallation fixes 99% of problems
+> A brand new gaming PC fixes 100% of problems
