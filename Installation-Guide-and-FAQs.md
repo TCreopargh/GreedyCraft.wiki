@@ -22,6 +22,7 @@ For how much memory to allocate, see this list:
 * **12GB** physical RAM - Allocate `8GB`
 * **10GB** physical RAM - Allocate `7GB`
 * **8GB** physical RAM - You probably can't play, but if you want to have a try anyway, allocate `6.5-7GB`
+* **Less than 8GB**: Don't try it, give up.
 
 **Note: 1GB = 1024MB**. *if it suggests you to allocate 10GB you should put `10240` in both of min and max boxes.*
 
@@ -36,6 +37,10 @@ For how much memory to allocate, see this list:
 ```
 Note: not using these arguments might make your game very laggy, or run out of memory.
 It is also recommended to set the window size of the game to your monitor's resolution. Click on the `Game windows` tag on the top and check `Start Minecraft maximized`. Also set the Windows height and width to match your screen. (usually 1920 * 1080)
+
+After all of these steps your screen should look like this:
+![](https://i.imgur.com/TGUJY2m.png)
+Memory allocation values may vary depending on your physical RAM.
 
 #### Now that's it! 
 If you have 12GB RAM and above, you can now launch the instance and play! 
