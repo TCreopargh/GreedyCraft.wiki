@@ -107,6 +107,9 @@ Normally the modpack takes **10-20 mins** to load, depending on your  computer's
 * Join our [discord](https://discord.gg/qYacV8KCck) for help and discussion.
 
 > Hint
+
 > A reboot fixes 90% of problems
+
 > A system reinstallation fixes 99% of problems
+
 > A brand new gaming PC fixes 100% of problems
