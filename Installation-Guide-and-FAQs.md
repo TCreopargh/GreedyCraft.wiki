@@ -97,6 +97,10 @@ Normally the modpack takes **10-20 mins** to load, depending on your  computer's
 **Stuck after 80%, or more specifically at around 95%**: You don't have enough RAM for the game to load so it has to garbage collect every time it loads a small bit of data, which makes the progress extremely slowly or don't move at all. Increase your memory allocation, also increase your virtual memory and try again.
 **Stuck at 100% or the black screen after 100%**: Your computer has a connection problem with Mojang services. If you're on windows, try to close the game until a window pops up saying the app is not responding. Click on "Check for a solution" and it should be fixed. If it didn't, restart the game. If the problem still persists, disconnect your computer from Internet and play this game, because Mojang services are probably down.
 **Help! I still get memory issues even though I tried all fixes above**: If you don't have more than 16GB of RAM, try to install more RAM on your computer. If you have more than 16GB of RAM and still get crashes no matter what, consider reinstalling your system.
+
+### I have other problems not listed above!
+* Join our [discord](https://discord.gg/qYacV8KCck) for help and discussion.
+
 > Hint
 > A reboot fixes 90% of problems
 > A system reinstallation fixes 99% of problems
