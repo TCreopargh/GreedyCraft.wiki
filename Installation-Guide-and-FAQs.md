@@ -96,6 +96,9 @@ https://github.com/djpadbit/Sound-Physics/releases/tag/1.0.10-1 (select the [Sou
 * If you encounter a crash every time you try to join a specific save file, you can restore its backup. (Click on `backups` in the world selection menu)
 * If you find a crash that can be reproduced by performing a specific set of actions, please report the issue on [GitHub.](https://github.com/TCreopargh/GreedyCraft/tree/curseforge/scripts)
 
+### Sometimes I can't interact with any block and when I look at a block it says "Waiting for Server..."
+* This is because the server can't maintain its TPS, ticks per second (and yes, single player is basically your computer setting up a server called internal server and then connect to itself). This can be caused by a lot of things, the most common one is chunks are being loaded (chunk loading takes a long time in this modpack because of the complicated terrain and structures), normally if you wait for a while the server will keep up and everything goes back to normal. If you experience this issue constantly happening at your base, maybe try to disable some multiblock machines when you don't use them. If this issue persists for a very long time, please submit an issue on GitHub and provide your latest stall report (located in stall-reports folder in your Minecraft instance folder) 
+
 ### Help! My modpack takes way too long to load / it stucks when loading and is not responding
 Normally the modpack takes **10-20 mins** to load, depending on your  computer's specs. You can actually tell the problem by looking at where the progress bar stucks.
 **Stuck before 80%**: There is a few places where the progress bar will stuck for a few minutes, this is normal. But if it doesn't progress after 7 minutes, it might because a mod is checking for update and your network is blocked. If this happens restart the game.
