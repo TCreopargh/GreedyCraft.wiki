@@ -78,6 +78,7 @@ https://github.com/djpadbit/Sound-Physics/releases/tag/1.0.10-1 (select the [Sou
 * Although it's not recommended, you can set the overall graphics from `fancy` to `fast` if your PC still can't handle it. This makes you able to X-ray through leaves because leaves are solid blocks now but can still be walked into, please don't abuse it.
 
 ### Some blocks disappear when I view them from a certain angle!
+* Before you do the next step, try updating your GPU driver.
 * Your graphic card probably is not compatible with the Vertex Buffer Objects (VBOs). To fix this, go to your video settings and set `useVBOs` to off.
 * If the problem persists, go to video settings -> performance and set `Render Regions` to off.
 * The game optimizes rendering of certain tiles and entities so that they aren't rendered when you can't see them. if they disappear when you can still see them, go to Mod settings -> Entity Culling and increase the difference values.
@@ -97,7 +98,7 @@ https://github.com/djpadbit/Sound-Physics/releases/tag/1.0.10-1 (select the [Sou
 * If you find a crash that can be reproduced by performing a specific set of actions, please report the issue on [GitHub.](https://github.com/TCreopargh/GreedyCraft/tree/curseforge/scripts)
 
 ### Sometimes I can't interact with any block and when I look at a block it says "Waiting for Server..."
-* This is because the server can't maintain its TPS, ticks per second (and yes, single player is basically your computer setting up a server called internal server and then connect to itself). This can be caused by a lot of things, the most common one is chunks are being loaded (chunk loading takes a long time in this modpack because of the complicated terrain and structures), normally if you wait for a while the server will keep up and everything goes back to normal. If you experience this issue constantly happening at your base, maybe try to disable some multiblock machines when you don't use them. If this issue persists for a very long time, please submit an issue on GitHub and provide your latest stall report (located in stall-reports folder in your Minecraft instance folder) 
+This is because the server can't maintain its TPS, ticks per second (and yes, single player is basically your computer setting up a server called internal server and then connect to itself). This can be caused by a lot of things, the most common one is chunks are being loaded (chunk loading takes a long time in this modpack because of the complicated terrain and structures), normally if you wait for a while the server will keep up and everything goes back to normal. If you experience this issue constantly happening at your base, maybe try to disable some multiblock machines when you don't use them. If this issue persists for a very long time, please submit an issue on GitHub and provide your latest stall report (located in stall-reports folder in your Minecraft instance folder) 
 
 ### Help! My modpack takes way too long to load / it stucks when loading and is not responding
 Normally the modpack takes **10-20 mins** to load, depending on your  computer's specs. You can actually tell the problem by looking at where the progress bar stucks.
@@ -105,6 +106,12 @@ Normally the modpack takes **10-20 mins** to load, depending on your  computer's
 **Stuck after 80%, or more specifically at around 95%**: You don't have enough RAM for the game to load so it has to garbage collect every time it loads a small bit of data, which makes the progress extremely slowly or don't move at all. Increase your memory allocation, also increase your virtual memory and try again.
 **Stuck at 100% or the black screen after 100%**: Your computer has a connection problem with Mojang services. If you're on windows, try to close the game until a window pops up saying the app is not responding. Click on "Check for a solution" and it should be fixed. If it didn't, restart the game. If the problem still persists, disconnect your computer from Internet and play this game, because Mojang services are probably down.
 **Help! I still get memory issues even though I tried all fixes above**: If you don't have more than 16GB of RAM, try to install more RAM on your computer. If you have more than 16GB of RAM and still get crashes no matter what, consider reinstalling your system.
+
+### My graphics are not displaying properly!
+Update your GPU driver.
+
+### How to enable cheats?
+This modpack contains a small anti-cheat system that prevents usage of some commands in adventure and expert modes. The goal is to prevent players that want to cheat a little for a little bit of convenience, but then end up finding the game isn't fun anymore because they didn't create everything by themselves. However if you just want to test things, you can create a world with creative mode and then can switch between gamemodes as well as locking and unlocking game stages. If you want a free survival play, use casual mode. Just a one thing to note: the last reward and the end of the story are only available to people who has legitimately beat the game.
 
 ### I have other problems not listed above!
 * Join our [discord](https://discord.gg/qYacV8KCck) for help and discussion.
