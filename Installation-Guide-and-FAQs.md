@@ -27,11 +27,16 @@ For how much memory to allocate, see this list:
 
 **Note: 1GB = 1024MB**. *if it suggests you to allocate 10GB you should put `10240` in both of min and max boxes.*
 
-> How to view physical memory on your computer: 
-> >**Step 1**: `Click “Start”` Begin by clicking on the “Start” menu, located in the bottom left of your screen. 
+> How to view physical memory on your computer
+: 
+>>**Step 1**: `Click “Start”` Begin by clicking on the “Start” menu, located in the bottom left of your screen. 
+
 >>**Step 2**: `Find “About Your PC”` Next, type “About Your PC” and press enter when the correct result appears. 
+
 >>**Step 3**: `Navigate to “Device Specifications”` A window should appear called, “About.” Scroll down using the navigation bar on the right side of the window until you see a section titled, “Device Specifications.” 
+
 >>**Step 4**: `Find out how much RAM` you have Look for a line titled, “Installed RAM.” This will tell you how much RAM your PC currently has installed.
+
 * Then, **fill out your Java arguments**. This set of JVM arguments are designed for this modpack, so paste them into the box below `Java arguments` (make sure you copied all of them): 
 ```
 -Xss4M -XX:+AggressiveOpts -XX:+UseConcMarkSweepGC -XX:+UseParNewGC -XX:+CMSConcurrentMTEnabled -XX:ParallelGCThreads=8 -Dsun.rmi.dgc.server.gcInterval=1800000 -XX:+UnlockExperimentalVMOptions -XX:+ExplicitGCInvokesConcurrent -XX:MaxGCPauseMillis=50 -XX:+AlwaysPreTouch -XX:+UseStringDeduplication -Dfml.ignorePatchDiscrepancies=true -Dfml.ignoreInvalidMinecraftCertificates=true -XX:-OmitStackTraceInFastThrow -XX:+OptimizeStringConcat -XX:+UseAdaptiveGCBoundary -XX:NewRatio=3 -Dfml.readTimeout=90 -XX:+UseFastAccessorMethods -XX:CMSInitiatingOccupancyFraction=75 -XX:+CMSScavengeBeforeRemark -XX:+UseCMSInitiatingOccupancyOnly
@@ -102,6 +107,9 @@ Normally the modpack takes **10-20 mins** to load, depending on your  computer's
 * Join our [discord](https://discord.gg/qYacV8KCck) for help and discussion.
 
 > Hint
+
 > A reboot fixes 90% of problems
+
 > A system reinstallation fixes 99% of problems
+
 > A brand new gaming PC fixes 100% of problems
