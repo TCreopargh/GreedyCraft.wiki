@@ -6,6 +6,7 @@ Both release and development versions should be ok.
 
 Open your MultiMC, set up the launcher, select the language etc, until you come to this interface:
 ![Imgur](https://imgur.com/eFidUKS.png)
+
 Now simply **Drag** the zip file you just downloaded into this window to start installing. (or you can also click Add Instance -> import from zip)
 The installing can take **10-30 minutes**, depending on your network condition. It may be stuck on "resolving mod ids" for a long time but eventually it will progress forward.
 > Note: if you encounter an error with message `failed to commit instance even after multiple retries. it is being blocked by something` at the end of the installation, you don't have to try again, go to the instance folder, click on the folder beginning with `_temp `something (can't remember the exact name but if you find a folder with temp in its name just click on it), now find the folder with the most recent modification date (most probably you will only see one folder, that's it, copy it out of the _temp folder and rename it to GreedyCraft. Then open your MultiMC again and you should be able to see it. Don't forget to delete the _temp folder afterwards.
@@ -40,6 +41,7 @@ It is also recommended to set the window size of the game to your monitor's reso
 
 After all of these steps your screen should look like this:
 ![](https://i.imgur.com/TGUJY2m.png)
+
 Memory allocation values may vary depending on your physical RAM.
 
 #### Now that's it! 
