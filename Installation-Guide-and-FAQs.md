@@ -93,7 +93,7 @@ https://github.com/djpadbit/Sound-Physics/releases/tag/1.0.10-1 (select the [Sou
 * If something has fundamentally changed it should be documented in the modpack guide book, look it up for details.
 
 ### My game keeps crashing!
-* If the game crashes directly to your desktop and does not show any "Oops GreedyCraft has crashed" screen:  The solution is written above, under the "Try these steps!" title.
+* If the game crashes directly to your desktop and does not show any "Oops GreedyCraft has crashed" screen:  This is a memory related issue. The solution is written above, under the "Try these steps!" title.
 * If you encounter a crash every time you try to join a specific save file, you can restore its backup. (Click on `backups` in the world selection menu)
 * If you find a crash that can be reproduced by performing a specific set of actions, please report the issue on [GitHub.](https://github.com/TCreopargh/GreedyCraft/tree/curseforge/scripts)
 
