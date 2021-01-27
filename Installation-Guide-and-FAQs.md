@@ -57,7 +57,7 @@ the Mojang logo shows up), try to go to these two sites, download the mods and p
 https://optifine.net/adloadx?f=OptiFine_1.12.2_HD_U_G5.jar
 https://github.com/djpadbit/Sound-Physics/releases/tag/1.0.10-1 (select the [Sound-Physics-1.12.2-1.0.10-1.jar](https://github.com/djpadbit/Sound-Physics/releases/download/1.0.10-1/Sound-Physics-1.12.2-1.0.10-1.jar))
 
-### If you have less than 12GB RAM
+### If you have less than or equal to 12GB RAM
 #### OR your game crashes to your desktop during loading or normal gameplay (If you game crashes directly and don't show up a VanillaFix crash screen, it's because your game runs out of memory)
 ### Try these steps!
 * First, allocate more virtual memory. You just google "How to add virtual memory on (your system)" and find out how to do it. It's recommended to set 8GB of virtual memory if you have enough disk space. Also set up your virtual memory on an SSD so that it's faster.
