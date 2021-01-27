@@ -96,6 +96,8 @@ https://github.com/djpadbit/Sound-Physics/releases/tag/1.0.10-1 (select the [Sou
 * If the game crashes directly to your desktop and does not show any "Oops GreedyCraft has crashed" screen:  This is a memory related issue. The solution is written above, under the "Try these steps!" title.
     * When this happens you can find "failed to write core dump", "java.lang.OutOfMemoryError" or "ACCESS_VIOLATION" at the end of your latest.log. Don't report this as a bug.
 * If you encounter a crash every time you try to join a specific save file, you can restore its backup. (Click on `backups` in the world selection menu)
+* If you have changed resource pack or shaders in-game, some items might not be rendered properly, and trying to load the texture of some items might lead to a crash. It's recommended to restart your modpack after changing textures.
+* Restart your computer to see if it fixes the crash. This sometimes magically fixes a lot of things.
 * If you find a crash that can be reproduced by performing a specific set of actions, please report the issue on [GitHub.](https://github.com/TCreopargh/GreedyCraft/tree/curseforge/scripts)
 
 ### Sometimes I can't interact with any block and when I look at a block it says "Waiting for Server..."
