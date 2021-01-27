@@ -78,7 +78,7 @@ https://github.com/djpadbit/Sound-Physics/releases/tag/1.0.10-1 (select the [Sou
 * Although it's not recommended, you can set the overall graphics from `fancy` to `fast` if your PC still can't handle it. This makes you able to X-ray through leaves because leaves are solid blocks now but can still be walked into, please don't abuse it.
 
 ### Some blocks disappear when I view them from a certain angle!
-* Before you do the next step, try updating your GPU driver.
+* Before you do the following steps, try updating your GPU driver, it might be because of your graphic card driver is out of date.
 * Your graphic card probably is not compatible with the Vertex Buffer Objects (VBOs). To fix this, go to your video settings and set `useVBOs` to off.
 * If the problem persists, go to video settings -> performance and set `Render Regions` to off.
 * The game optimizes rendering of certain tiles and entities so that they aren't rendered when you can't see them. if they disappear when you can still see them, go to Mod settings -> Entity Culling and increase the difference values.
@@ -90,7 +90,7 @@ https://github.com/djpadbit/Sound-Physics/releases/tag/1.0.10-1 (select the [Sou
 ### I need help on a specific mod or item!
 * Make use of your search engine. You can look for tutorial videos on the Internet, or look up the mod's wiki if there is one. Note that some recipes might have changed in this modpack, use JEI for the correct recipe.
 * Make use of JEI to look up recipes. Press U when hovering your mouse over an item to see its usage and P to see its recipe. 
-* If something has fundamentally changed it should be documented in the modpack guide book, look it up for details.
+* If something has fundamentally changed it should have been documented in the modpack guide book, look it up for details.
 
 ### My game keeps crashing!
 * If the game crashes directly to your desktop and does not show any "Oops GreedyCraft has crashed" screen:  This is a memory related issue. The solution is written above, under the "Try these steps!" title.
