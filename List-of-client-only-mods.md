@@ -3,7 +3,8 @@ Currently because there is no official server pack, you are allowed to make your
 Here is a list of client only mods in the modpack that I've gathered, which might help you. Just remove these mods from the modpack if you are going to make a server pack. 
 
 Note: I don't make sure this list is 100% correct, if you find the list missing mods or containing not client only mods please let me know!
-The version here may not match the actual version in the modpack, but no matter what version a mod is, a client only mod is always a client only mod (99.99% of the time)
+
+The version here may not match the actual version of the mod in the modpack, but no matter what version a mod is, a client only mod is always a client only mod (99.99% of the time)
 
  * soundsystemreloader(1.0.0)
  * FpsReducer-mc1.12.2-1.18
