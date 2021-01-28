@@ -121,6 +121,8 @@ This modpack contains a small anti-cheat system that prevents usage of some comm
 The modpack is too big to run on most servers and probably only expensive dedicated servers can handle it. But if this project gets enough attention and the latest version is proved by the community to be stable, I will begin to work on a server pack.
 Currently if you want to play with your friends, there are some ways to open your LAN server (which can be turned on in singleplayer) to the Internet. Try to google "minecraft open lan to internet" for methods.
 
+If you really need a server pack you can make one by yourself. The list of client only mods can be found in the sidebar of this wiki.
+
 ### I have other problems not listed above!
 * Join our [discord](https://discord.gg/qYacV8KCck) for help and discussion.
 
