@@ -112,7 +112,11 @@ Normally the modpack takes **10-20 mins** to load, depending on your  computer's
 * **Help! I still get memory issues even though I tried all fixes above**: If you don't have more than 16GB of RAM, try to install more RAM on your computer. If you have more than 16GB of RAM and still get crashes no matter what, consider reinstalling your system.
 
 ### My graphics are not displaying properly!
-Update your GPU driver.
+Update your GPU driver. If that doesn't fix it, turn off shaders.
+
+If some blocks don't show up when viewed from a certain angle, solution can be found above.
+
+If unknown items and some other items have glitched textures please restart your game. This sometimes happens after changing texture packs.
 
 ### How to enable cheats?
 This modpack contains a small anti-cheat system that prevents usage of some commands in adventure and expert modes. The goal is to prevent players that want to cheat a little for a little bit of convenience, but then end up finding the game isn't fun anymore because they didn't create everything by themselves. However if you just want to test things, you can create a world with creative mode and then can switch between gamemodes as well as locking and unlocking game stages. If you want a free survival play, use casual mode. Just a one thing to note: the last reward and the end of the story are only available to people who has legitimately beat the game.
