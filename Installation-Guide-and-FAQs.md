@@ -123,7 +123,7 @@ This modpack contains a small anti-cheat system that prevents usage of some comm
 
 ### I don't like the look of the default shader!
 The default shaderpack in the modpack is [Complementary Shaders](https://www.curseforge.com/minecraft/customization/complementary-shaders), the default profile used by this shaderpack is more realistic. But if you want a much more saturated look of the game you can replace the `ComplementaryShaders_(version).zip.txt` in the `shaderpacks` folder with another txt file in the same folder called `TCreoparghs_custom_shader_profile`. This profile is not so realistic but the color is more bright and saturated.
-Complementary shaders provides modded dimensions support and is the best shaderpack for heavily modded environment imo, but if you prefer other shaderpacks (SEUS, Sildur's, etc) you can use them instead.
+Complementary shaders provides support for modded dimensions, night vision, compatibility mode etc and is the best shaderpack for heavily modded environment imo, but if you prefer other shaderpacks (SEUS, Sildur's, etc) you can use them instead, but you might encounter incompatibilities or glitches, don't submit shader related bugs if you are not using the default shader.
 
 ### When will there be a server pack?
 The modpack is too big to run on most servers and probably only expensive dedicated servers can handle it. But if this project gets enough attention and the latest version is proved by the community to be stable, I will begin to work on a server pack.
