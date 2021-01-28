@@ -117,7 +117,7 @@ Update your GPU driver.
 ### How to enable cheats?
 This modpack contains a small anti-cheat system that prevents usage of some commands in adventure and expert modes. The goal is to prevent players that want to cheat a little for a little bit of convenience, but then end up finding the game isn't fun anymore because they didn't create everything by themselves. However if you just want to test things, you can create a world with creative mode and then can switch between gamemodes as well as locking and unlocking game stages. If you want a free survival play, use casual mode. Just a one thing to note: the last reward and the end of the story are only available to people who has legitimately beat the game.
 
-## When will there be a server pack?
+### When will there be a server pack?
 The modpack is too big to run on most servers and probably only expensive dedicated servers can handle it. But if this project gets enough attention and the latest version is proved by the community to be stable, I will begin to work on a server pack.
 Currently if you want to play with your friends, there are some ways to open your LAN server (which can be turned on in singleplayer) to the Internet. Try to google "minecraft open lan to internet" for methods.
 
