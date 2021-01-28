@@ -129,11 +129,3 @@ If you really need a server pack you can make one by yourself. The list of clien
 
 ### I have other problems not listed above!
 * Join our [discord](https://discord.gg/qYacV8KCck) for help and discussion.
-
-> Hint
-
-> A reboot fixes 90% of problems
-
-> A system reinstallation fixes 99% of problems
-
-> A brand new gaming PC fixes 100% of problems
