@@ -77,6 +77,7 @@ https://github.com/djpadbit/Sound-Physics/releases/tag/1.0.10-1 (select the [Sou
 * Descrease your render distance. This increases a lot of FPS but makes exploration less fun.
 * Although it's not recommended, you can set the overall graphics from `fancy` to `fast` if your PC still can't handle it. This makes you able to X-ray through leaves because leaves are solid blocks now but can still be walked into, please don't abuse it.
 * If you encounter lag only when looking towards a specific direction, it might be because there are a lot of tile entities (spawners, machines, etc) in that direction. Large dungeons are known to cause lag when looking at, so don't set your base near a large dungeon.
+
 **Note**: render distance can affect your FPS greatly. The default render distance is 7 which is playable, if you don't get enough FPS make it lower (but don't go below 5 because it will become unplayable) if you think you have enough FPS you can set it a little higher, but don't go above 10 if your computer is not an absolute beast.
 
 ### Some blocks disappear when I view them from a certain angle!
