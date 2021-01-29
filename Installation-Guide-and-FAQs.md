@@ -71,7 +71,7 @@ https://github.com/djpadbit/Sound-Physics/releases/tag/1.0.10-1 (select the [Sou
 ### I can finally play the game but it's very laggy!
 * If you play on a gaming laptop, you probably didn't run the game on your dedicated GPU. Open F3 debug screen and you might see your crappy Intel integrated graphics on the top right instead of your powerful GTX or RTX series. Visit [this link](https://windowsreport.com/minecraft-not-using-gpu/) for how you can make sure Minecraft runs on the correct GPU.
 * Press R and select `Clean Memory`, this might speed things up.
-* Use `/purge` command to clean ground items.
+* Use `/purge` command to clear all dropped items. When new chunks are generated some floras don't spawn on a suitable location and then drop as items. Too many dropped items can cause lag, make sure to do this often when exploring unexplored areas. 
 * If there are too many entities the game will lag for sure. There's an item that you can use to clear all entities on the top right of the quest menu. Back up your game before using!
 * Try turning off shaders if you don't have a good enough graphic card. Turning off shaders in-game might cause the game to freeze. It's recommended to close the game, use above methods (under the title `If you have less than 12GB RAM`) to remove shaders outside the game, and then restart the game.
 * Uninstall resource packs. Make sure to only uninstall resource packs starting with "Default Improved" because all other resource packs don't significantly affect performance and are necessary for an immersive game play.
