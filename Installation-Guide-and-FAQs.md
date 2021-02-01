@@ -11,6 +11,15 @@ Now simply **Drag** the zip file you just downloaded into this window to start i
 The installing can take **10-30 minutes**, depending on your network condition. It may be stuck on "resolving mod ids" for a long time but eventually it will progress forward.
 > Note: if you encounter an error with message `failed to commit instance even after multiple retries. it is being blocked by something` at the end of the installation, you don't have to try again, go to the instance folder, click on the folder named `_MMC_TEMP`, now find the folder with the most recent modification date (most probably you will only see one folder, that's it, copy it out of the _MMC_TEMP folder and rename it to GreedyCraft. Then open your MultiMC again and you should be able to see it. Don't forget to delete the _MMC_TEMP folder afterwards.
 
+### Install Optifine:
+Optifine is required for this modpack and not installing it can result in very low FPS and bad experience. Due to curseforge limitations you have to manually install optifine.
+
+**Download Link**: [https://optifine.net/adloadx?f=OptiFine_1.12.2_HD_U_G5.jar](https://optifine.net/adloadx?f=OptiFine_1.12.2_HD_U_G5.jar)
+
+Make sure you are downloading the **OptiFine_1.12.2_HD_U_G5** version. Earlier versions are known to cause glitches with default shaders and may result in lower performance as well.
+
+After downloading it, select the modpack icon in MultiMC and click on **Instance Folder** on the sidebar to open the modpack instance folder. Now just drop your downloaded jar file into `minecraft/mods` folder. Note: even if the jar says installer it can be directly thrown into the mods folder.
+
 ### Now it's the most important step: 
 After the steps above you should see an icon with name "GreedyCraft-(version)" in your MultiMC. Don't directly start the game, right click on it and select `Edit Instance`, go to `Settings` in the sidebar and check the checkboxes before `Java Installation`, `Memory` and `Java arguments`.
 Now do these things:
@@ -78,6 +87,7 @@ https://github.com/djpadbit/Sound-Physics/releases/tag/1.0.10-1 (select the [Sou
 * Descrease your render distance. This increases a lot of FPS but makes exploration less fun.
 * Although it's not recommended, you can set the overall graphics from `fancy` to `fast` if your PC still can't handle it. This makes you able to X-ray through leaves because leaves are solid blocks now but can still be walked into, please don't abuse it.
 * If you encounter lag only when looking towards a specific direction, it might be because there are a lot of tile entities (spawners, machines, etc) in that direction. Large dungeons are known to cause lag when looking at, so don't set your base near a large dungeon.
+* Make sure you have optifine installed. You can tell if optifine is installed by looking into your video settings and search for a "Shaderpacks" option. if there isn't one, you don't have optifine installed.
 
 **Note**: render distance can affect your FPS greatly. The default render distance is 7 which is playable, if you don't get enough FPS, set it lower (but don't go below 5 because it will become unplayable) if you think you have enough FPS you can set it a little higher, but don't go above 10 if your computer is not an absolute beast.
 
