@@ -14,6 +14,8 @@ The installing can take **10-30 minutes**, depending on your network condition. 
 ### Install Optifine:
 Optifine is required for this modpack and not installing it can result in very low FPS and bad experience. Due to curseforge limitations you have to manually install optifine.
 
+Note: if you don't use shaders, optifine must be installed as well, unless you want less than 10 FPS.
+
 **Download Link**: 
 [http://adfoc.us/serve/sitelinks/?id=475250&url=http://optifine.net/adloadx?f=OptiFine_1.12.2_HD_U_G5.jar&x=0dd7](http://adfoc.us/serve/sitelinks/?id=475250&url=http://optifine.net/adloadx?f=OptiFine_1.12.2_HD_U_G5.jar&x=0dd7)
 
