@@ -25,7 +25,7 @@ Make sure you are downloading the **OptiFine_1.12.2_HD_U_G5** version. Earlier v
 
 After downloading it, select the modpack icon in MultiMC and click on **Instance Folder** on the sidebar to open the modpack instance folder. Now just drop your downloaded jar file into `minecraft/mods` folder. (Note: I mean you should select the minecraft folder then select mods folder and paste your optifine there, not in both of minecraft and mods folder.) Note: even if the jar says installer it can be directly thrown into the mods folder.
 
-### Now it's the most important step: 
+### Allocate Memory and Fill in JVM Arguments: 
 After the steps above you should see an icon with name "GreedyCraft-(version)" in your MultiMC. Don't directly start the game, right click on it and select `Edit Instance`, go to `Settings` in the sidebar and check the checkboxes before `Java Installation`, `Memory` and `Java arguments`.
 Now do these things:
 * Click on `Auto Detect`	 under Java Installation and select your most recent **Java 8** version. **Note: Only Hotspot Java 8 (starting with 1.8.0_) is supported for the modpack. Higher Java versions and other implementations such as OpenJ9 are known to cause issues. Also only 64 bit Java is supported.**
