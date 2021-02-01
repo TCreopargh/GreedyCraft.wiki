@@ -65,10 +65,9 @@ Memory allocation values may vary depending on your physical RAM.
 
 #### Now that's it! 
 If you have 12GB RAM and above, you can now launch the instance and play! 
-The first run will take longer because MultiMC will download library files from Mojang. Also ModDirector will automatically download Optifine and some other mods not hosted on curseforge. 
+The first run will take longer because MultiMC will download library files from Mojang. Also ModDirector will automatically download some other mods that are not hosted on curseforge. 
 > If the moddirector somehow fails to download (game crashes before 
 the Mojang logo shows up), try to go to these two sites, download the mods and put them into the mods folder. Then moddirector should not attempt to download mods.
-https://optifine.net/adloadx?f=OptiFine_1.12.2_HD_U_G5.jar
 https://github.com/djpadbit/Sound-Physics/releases/tag/1.0.10-1 (select the [Sound-Physics-1.12.2-1.0.10-1.jar](https://github.com/djpadbit/Sound-Physics/releases/download/1.0.10-1/Sound-Physics-1.12.2-1.0.10-1.jar))
 
 ### If you have less than or equal to 12GB RAM
