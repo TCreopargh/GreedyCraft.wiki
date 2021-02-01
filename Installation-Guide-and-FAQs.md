@@ -110,9 +110,6 @@ https://github.com/djpadbit/Sound-Physics/releases/tag/1.0.10-1 (select the [Sou
 * Make use of JEI to look up recipes. Press U when hovering your mouse over an item to see its usage and P to see its recipe. 
 * If something has fundamentally changed it should have been documented in the modpack guide book, look it up for details.
 
-### After entering my first world for a few minutes I got a crash caused by Dungeons2!
-This seems to be because dungeon 2 can't find its dungeon config file which is generated in the mods folder and it is just generated when opening the modpack for the first time. If you restart the game (or simply click go back to menu and rejoin the world) it should never happen again. I will add the dungeon config file into the modpack in the next version and see if this can fix it, if Curseforge allows to add this into the mods folder.
-
 ### My game keeps crashing!
 * If the game crashes directly to your desktop and does not show any "Oops GreedyCraft has crashed" screen:  This is a memory related issue. The solution is written above, under the "Try these steps!" title.
     * When this happens you can find "failed to write core dump", "java.lang.OutOfMemoryError" or "ACCESS_VIOLATION" at the end of your latest.log. Don't report this as a bug.
