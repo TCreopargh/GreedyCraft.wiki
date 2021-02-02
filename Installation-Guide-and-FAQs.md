@@ -79,6 +79,9 @@ https://github.com/djpadbit/Sound-Physics/releases/tag/1.0.10-1 (select the [Sou
 * Try to allocate less memory to the modpack. If your system occupies too much memory the above RAM allocation recommendations might not work for you. Go to the place where you set the RAM allocation and decrease both min and max values with a step of 512M, if it still doesn't work decrease again.
 * Decrease your render distance. High render distance tremendously increases RAM usage and makes your game laggy. If you encounter RAM related crashes and / or low FPS, decrease render distance in your video settings.
 
+## Updating the Modpack
+To update the modpack, simply repeat the installation process. **DO NOT** try to unzip the modpack and override old files with the new ones, this break things!
+
 ## FAQs
 
 ### I can finally play the game but it's very laggy!
