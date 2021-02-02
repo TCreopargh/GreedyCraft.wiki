@@ -140,7 +140,9 @@ This modpack contains a small anti-cheat system that prevents usage of some comm
 
 ### I see strange texts in the game!
 If you see strange symbols on tooltips of AbyssalCraft items, it's not a bug, it's a feature. You will have to reveal it by visiting AbyssalCraft dimensions.
+
 If you see Chinese characters it might be because I forgot to translate some text into English. Please report it on github or in discord channel.
+
 If you see something that is obviously a garbled text (strange characters that clearly don't belong to any of the languages in the world can be found in them), you may have encountered a encoding problem. This usually happens in the Main Menu, it's because some mod developers are not using UTF-8 to encode their config files and this can cause special characters (expecially § sign which is used in color codes) to appear different on different systems. This is unfortunately not fixable, but luckily there should only be a few places where this can happen, because most other files are encoded as UTF-8.
 If you want it to become normal you will have to manually convert the encodings of the problematic file. Some known files that have this problem are in these folders: `config/CustomMainMenu` and `minemenu`.
 
@@ -151,6 +153,7 @@ Complementary shaders provides support for modded dimensions, night vision, comp
 
 ### When will there be a server pack?
 The modpack is too big to run on most servers and probably only expensive dedicated servers can handle it. But if this project gets enough attention and the latest version is proved by the community to be stable, I will begin to work on a server pack.
+
 Currently if you want to play with your friends, there are some ways to open your LAN server (which can be turned on in singleplayer) to the Internet. Try to google "minecraft open lan to internet" for methods.
 
 If you really need a server pack you can make one by yourself. The list of client only mods can be found in the sidebar of this wiki.
