@@ -138,6 +138,12 @@ If unknown items and some other items have glitched textures please restart your
 ### How to enable cheats?
 This modpack contains a small anti-cheat system that prevents usage of some commands in adventure and expert modes. The goal is to prevent players that want to cheat a little for a little bit of convenience, but then end up finding the game isn't fun anymore because they didn't create everything by themselves. However if you just want to test things, you can create a world with creative mode and then can switch between gamemodes as well as locking and unlocking game stages. If you want a free survival play, use casual mode. Just a one thing to note: the last reward and the end of the story are only available to people who has legitimately beat the game.
 
+### I see strange texts in the game!
+If you see strange symbols on tooltips of AbyssalCraft items, it's not a bug, it's a feature. You will have to reveal it by visiting AbyssalCraft dimensions.
+If you see Chinese characters it might be because I forgot to translate some text into English. Please report it on github or in discord channel.
+If you see something that is obviously a garbled text (strange characters that clearly don't belong to any of the languages in the world can be found in them), you may have encountered a encoding problem. This usually happens in the Main Menu, it's because some mod developers are not using UTF-8 to encode their config files and this can cause special characters (expecially § sign which is used in color codes) to appear different on different systems. This is unfortunately not fixable, but luckily there should only be a few places where this can happen, because most other files are encoded as UTF-8.
+If you want it to become normal you will have to manually convert the encodings of the problematic file. Some known files that have this problem are in these folders: `config/CustomMainMenu` and `minemenu`.
+
 ### I don't like the look of the default shader!
 The default shaderpack in the modpack is [Complementary Shaders](https://www.curseforge.com/minecraft/customization/complementary-shaders), the default look of this shaderpack is semi-realistic. But if you want a much more saturated look of the game you can replace the `ComplementaryShaders_(version).zip.txt` in the `shaderpacks` folder with another txt file in the same folder called `TCreoparghs_custom_shader_profile`. This profile is not so realistic but the graphics are much more bright and saturated.
 
