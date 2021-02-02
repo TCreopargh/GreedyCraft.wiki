@@ -143,7 +143,7 @@ If you see strange symbols on tooltips of AbyssalCraft items, it's not a bug, it
 
 If you see Chinese characters it might be because I forgot to translate some text into English. Please report it on github or in discord channel.
 
-If you see something that is obviously a garbled text (strange characters that clearly don't belong to any of the languages in the world can be found in them), you may have encountered a encoding problem. This usually happens in the Main Menu, it's because some mod developers are not using UTF-8 to encode their config files and this can cause special characters (namely § sign which is used in color codes) to appear different on different systems. This is unfortunately not fixable, but luckily there should only be a few places where this can happen, because most other files are encoded as UTF-8.
+If you see something that is obviously a garbled text (strange characters that clearly don't belong to any of the languages in the world can be found in them), you may have encountered a encoding problem. This usually happens in the Main Menu, it's because some mod developers are not using UTF-8 to encode their config files and this can cause special characters (mainly the § sign which is used in color codes) to appear different on different systems. This is unfortunately not fixable, but luckily there should only be a few places where this can happen, because most other files are encoded as UTF-8.
 If you want it to become normal you will have to manually convert the encodings of the problematic file. Some known files that have this problem are in these folders: `config/CustomMainMenu` and `minemenu`.
 
 ### I don't like the look of the default shader!
