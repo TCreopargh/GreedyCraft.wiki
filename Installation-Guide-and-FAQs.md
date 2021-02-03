@@ -110,6 +110,12 @@ To update the modpack, simply repeat the installation process. **DO NOT** try to
 * Press F5 to switch camera position between left and right, press directional keys to adjust camera position to your preference.
 * 3rd person mode is recommended, especially for battle and adventure. However if you are doing tasks that are easier to do in 1st person (building, bridging, etc) you can switch to 1st person by pressing F6 at any time.
 
+### Sometimes music stop playing!
+Ambience extras (which is used to play music in specific events) has a bug where it sometimes just stop playing. This can happen when you tab out of the game, but there's still a chance to happen if you don't tab out.
+If background music doesn't play for a long time (or you are fighting a boss or a horde of monsters and hear no music), press Alt + Minus key on your numpad to reload the music.
+Note: less than 10 minutes of pause in overworld between music is intended because I don't want music to play all the time. But when you are in an event (boss battles or have 6 or more monsters near you and you have taken damage) and there is no music, you can tell that the music system is bugged. Just reload it with the said hotkey.
+If you hear completely no sound (and you make sure you computer isn't muted), this might be a bug that exists in vanilla which usually happens when you plug / unplug your headset or speaker. To fix this, Press F3 + S to reload the sound system.
+
 ### I need help on how to progress in the game!
 * When first joining a world you are given a modpack guide book. Read it carefully because most problems you might ask are written on it.
 * Join our [discord](https://discord.gg/qYacV8KCck) for help and discussion.
