@@ -1,5 +1,5 @@
 ## GreedyCraft Installation Guide
-First, **DO NOT USE** the new curseforge launcher to install this modpack because it's currently unstable and when importing a very large modpack like this it either freezes or crashes.
+First, **It's not recommended to use** the new curseforge launcher to install this modpack because it's currently unstable and when importing a very large modpack like this it either freezes or crashes.
 
 Instead, we use **MultiMC** to install the modpack. It can be downloaded here: https://multimc.org/ 
 Both release and development versions should be ok.
@@ -103,6 +103,12 @@ To update the modpack, simply repeat the installation process. **DO NOT** try to
 * Your graphic card probably is not compatible with the Vertex Buffer Objects (VBOs). To fix this, go to your video settings and set `useVBOs` to off.
 * If the problem persists, go to video settings -> performance and set `Render Regions` to off.
 * The game optimizes rendering of certain tiles and entities so that they aren't rendered when you can't see them. if they disappear when you can still see them, go to Mod settings -> Entity Culling and increase the difference values.
+
+### How do I switch between POVs?
+* Press F6 to switch between 1st and 3rd person mode
+* Press F7 to disable / enable real first person (which renders your own body in 1st person)
+* Press F5 to switch camera position between left and right, press directional keys to adjust camera position to your preference.
+* 3rd person mode is recommended, especially for battle and adventure. However if you are doing tasks that are easier to do in 1st person (building, bridging, etc) you can switch to 1st person by pressing F6 at any time.
 
 ### I need help on how to progress in the game!
 * When first joining a world you are given a modpack guide book. Read it carefully because most problems you might ask are written on it.
