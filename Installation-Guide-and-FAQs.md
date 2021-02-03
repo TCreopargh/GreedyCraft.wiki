@@ -109,6 +109,7 @@ To update the modpack, simply repeat the installation process. **DO NOT** try to
 * Press F7 to disable / enable real first person (which renders your own body in 1st person)
 * Press F5 to switch camera position between left and right, press directional keys to adjust camera position to your preference.
 * 3rd person mode is recommended, especially for battle and adventure. However if you are doing tasks that are easier to do in 1st person (building, bridging, etc) you can switch to 1st person by pressing F6 at any time.
+* If you have decided to use vanilla 1st person mode please set `View Bobbing` to ON for best results.
 
 ### Sometimes music stop playing!
 Ambience extras (which is used to play music in specific events) has a bug where it sometimes just stop playing. This can happen when you tab out of the game, but there's still a chance to happen if you don't tab out.
