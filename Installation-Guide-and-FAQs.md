@@ -19,7 +19,7 @@
   * [Sometimes I can't interact with any block and when I look at a block it says "Waiting for Server..."](#sometimes-i-cant-interact-with-any-block-and-when-i-look-at-a-block-it-says-waiting-for-server)
   * [Help! My modpack takes way too long to load / it stucks when loading and is not responding](#help-my-modpack-takes-way-too-long-to-load--it-stucks-when-loading-and-is-not-responding)
   * [My graphics are not displaying properly!](#my-graphics-are-not-displaying-properly)
-  * [Why I can't see my worn armor?](#why-i-cant-see-my-worn-armor)
+  * [Why can't I see my worn armor?](#why-cant-i-see-my-worn-armor)
   * [How to enable cheats?](#how-to-enable-cheats)
   * [I see strange texts in the game!](#i-see-strange-texts-in-the-game)
   * [I don't like the look of the default shader!](#i-dont-like-the-look-of-the-default-shader)
@@ -188,7 +188,7 @@ If some blocks don't show up when viewed from a certain angle, solution can be f
 
 If unknown items and some other items have glitched textures please restart your game. This sometimes happens after changing shaders or texture packs.
 
-### Why I can't see my worn armor?
+### Why can't I see my worn armor?
 This is intended. Armor models are disabled by default because Construct's Armory armors are not very compatible with Mo'bends and causes visual glitch.
 
 However vanilla armors should work well, if you really want to enable armor models, click on the "Hidden Armor" button in your inventory (on bottom right corner of your avatar) and you can toggle armor visibility there.
