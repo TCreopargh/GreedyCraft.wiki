@@ -71,7 +71,7 @@ https://github.com/djpadbit/Sound-Physics/releases/tag/1.0.10-1 (select the [Sou
 * Decrease your render distance. High render distance tremendously increases RAM usage and makes your game laggy. If you encounter RAM related crashes and / or low FPS, decrease render distance in your video settings.
 * If you switched off shaders, set video settings -> performance -> `Fast Render` to `ON`.
 
-## Updating the Modpack
+## Updating from an older version
 To update the modpack, simply repeat the installation process. **DO NOT** try to unzip the modpack and override old files with the new ones, this break things!
 Then move your `saves` folder from your old instance folder to the new one.
 If you want to move minimap caches and waypoints, move all folders that start with `Xaero` as well.
