@@ -1,6 +1,6 @@
 ## Navigate
 * [Installation Guide](#greedycraft-installation-guide)
-* [Less than 12GB RAM solution](#try-these-steps!)
+* [Less than 12GB RAM solution](#try-these-steps)
 * [Updating from an older version](#updating-from-an-older-version)
 * [Frequently Asked Questions](#faqs)
 
