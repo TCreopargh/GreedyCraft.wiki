@@ -14,6 +14,7 @@
   * [I need help on a specific mod or item!](#i-need-help-on-a-specific-mod-or-item)
   * [My game keeps crashing!](#my-game-keeps-crashing)
   * [Sometimes I can't interact with any block and when I look at a block it says "Waiting for Server..."](#sometimes-i-cant-interact-with-any-block-and-when-i-look-at-a-block-it-says-waiting-for-server)
+  * [Help! My modpack takes way too long to load / it stucks when loading and is not responding](#help-my-modpack-takes-way-too-long-to-load--it-stucks-when-loading-and-is-not-responding)
   * [My graphics are not displaying properly!](#my-graphics-are-not-displaying-properly)
   * [How to enable cheats?](#how-to-enable-cheats)
   * [I see strange texts in the game!](#i-see-strange-texts-in-the-game)
