@@ -14,18 +14,7 @@ The installing can take **10-30 minutes**, depending on your network condition. 
 ### ~~Install Optifine~~:
 ~~Optifine is required for this modpack and not installing it can result in very low FPS and bad experience. Due to curseforge limitations you have to manually install optifine.~~
 
-~~Note: even if you don't use shaders, optifine must be installed as well, unless you want like less than 10 FPS.~~
-
 **IN VERSION 1.29.0 AND ABOVE, Optifine is automatically downloaded by ModDirector so you don't have to install optifine by yourself.** Make sure you have a good network connection when launching the modpack for the first time!
-
-**Download Link**: 
-[http://adfoc.us/serve/sitelinks/?id=475250&url=http://optifine.net/adloadx?f=OptiFine_1.12.2_HD_U_G5.jar&x=0dd7](http://adfoc.us/serve/sitelinks/?id=475250&url=http://optifine.net/adloadx?f=OptiFine_1.12.2_HD_U_G5.jar&x=0dd7)
-
-**Mirror**: [https://optifine.net/adloadx?f=OptiFine_1.12.2_HD_U_G5.jar](https://optifine.net/adloadx?f=OptiFine_1.12.2_HD_U_G5.jar)
-
-Make sure you are downloading the **OptiFine_1.12.2_HD_U_G5** version. Earlier versions are known to cause glitches with default shaders and may result in lower performance as well.
-
-After downloading it, select the modpack icon in MultiMC and click on **Instance Folder** on the sidebar to open the modpack instance folder. Now just drop your downloaded jar file into `minecraft/mods` folder. (Note: I mean you should select the minecraft folder then select mods folder and paste your optifine there, not in both of minecraft and mods folder.) Note: even if the jar says installer it can be directly thrown into the mods folder.
 
 ### Allocate Memory and Fill in JVM Arguments: 
 After the steps above you should see an icon with name "GreedyCraft-(version)" in your MultiMC. Don't directly start the game, right click on it and select `Edit Instance`, go to `Settings` in the sidebar and check the checkboxes before `Java Installation`, `Memory` and `Java arguments`.
