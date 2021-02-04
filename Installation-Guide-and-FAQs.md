@@ -3,7 +3,7 @@
   * [Installing modpack with MultiMC](#installing-modpack-with-multimc)
   * [~~Install Optifine~~ (No longer required)](#install-optifine)
   * [Allocate Memory and Fill in JVM Arguments](#allocate-memory-and-fill-in-jvm-arguments)
-  * [Less than 12GB RAM solution](#try-these-steps)
+  * [Less than 12GB RAM solution](#if-you-have-less-than-or-equal-to-12gb-ram)
 * [Updating from an older version](#updating-from-an-older-version)
 * [Frequently Asked Questions](#faqs)
   * [I can finally play the game but it's very laggy!](#i-can-finally-play-the-game-but-its-very-laggy)
