@@ -11,10 +11,12 @@ Now simply **Drag** the zip file you just downloaded into this window to start i
 The installing can take **10-30 minutes**, depending on your network condition. It may be stuck on "resolving mod ids" for a long time but eventually it will progress forward.
 > Note: if you encounter an error with message `failed to commit instance even after multiple retries. it is being blocked by something` at the end of the installation, you don't have to try again, go to the instance folder, click on the folder named `_MMC_TEMP`, now find the folder with the most recent modification date (most probably you will only see one folder, that's it, copy it out of the _MMC_TEMP folder and rename it to GreedyCraft. Then open your MultiMC again and you should be able to see it. Don't forget to delete the _MMC_TEMP folder afterwards.
 
-### Install Optifine:
-Optifine is required for this modpack and not installing it can result in very low FPS and bad experience. Due to curseforge limitations you have to manually install optifine.
+### ~~Install Optifine~~:
+~~Optifine is required for this modpack and not installing it can result in very low FPS and bad experience. Due to curseforge limitations you have to manually install optifine.~~
 
-Note: even if you don't use shaders, optifine must be installed as well, unless you want like less than 10 FPS.
+~~Note: even if you don't use shaders, optifine must be installed as well, unless you want like less than 10 FPS.~~
+
+**IN VERSION 1.29.0 AND ABOVE, Optifine is automatically downloaded by ModDirector so you don't have to install optifine by yourself.** Make sure you have a good network connection when launching the modpack for the first time!
 
 **Download Link**: 
 [http://adfoc.us/serve/sitelinks/?id=475250&url=http://optifine.net/adloadx?f=OptiFine_1.12.2_HD_U_G5.jar&x=0dd7](http://adfoc.us/serve/sitelinks/?id=475250&url=http://optifine.net/adloadx?f=OptiFine_1.12.2_HD_U_G5.jar&x=0dd7)
@@ -68,6 +70,7 @@ If you have 12GB RAM and above, you can now launch the instance and play!
 The first run will take longer because MultiMC will download library files from Mojang. Also ModDirector will automatically download some other mods that are not hosted on curseforge. 
 > If the moddirector somehow fails to download (game crashes before 
 the Mojang logo shows up), try to go to these sites, download the mods and put them into the mods folder. Then moddirector should not attempt to download mods.
+https://optifine.net/adloadx?f=OptiFine_1.12.2_HD_U_G5.jar
 https://github.com/djpadbit/Sound-Physics/releases/tag/1.0.10-1 (select the [Sound-Physics-1.12.2-1.0.10-1.jar](https://github.com/djpadbit/Sound-Physics/releases/download/1.0.10-1/Sound-Physics-1.12.2-1.0.10-1.jar))
 
 ### If you have less than or equal to 12GB RAM
