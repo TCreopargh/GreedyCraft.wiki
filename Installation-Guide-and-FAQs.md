@@ -109,6 +109,8 @@ To update the modpack, simply repeat the installation process. **DO NOT** try to
 
 Then move your `saves` folder from your old instance folder to the new one.
 
+(Click on `Instance Folder` on the sidebar when selecting an instance in MultiMC, then click on `minecraft` folder)
+
 ### Moving waypoints and map caches
 
 If you want to move minimap caches and waypoints, move all folders that start with `Xaero` as well.
