@@ -5,6 +5,9 @@
   * [Allocate Memory and Fill in JVM Arguments](#allocate-memory-and-fill-in-jvm-arguments)
   * [Less than 12GB RAM solution](#if-you-have-less-than-or-equal-to-12gb-ram)
 * [Updating from an older version](#updating-from-an-older-version)
+  * [Reinstallation](#reinstallation)
+  * [Moving save files](#moving-save-files)
+  * [Moving waypoints and map caches](#moving-waypoints-and-map-caches)
 * [Frequently Asked Questions](#faqs)
   * [I can finally play the game but it's very laggy!](#i-can-finally-play-the-game-but-its-very-laggy)
   * [Some blocks disappear when I view them from a certain angle!](#some-blocks-disappear-when-i-view-them-from-a-certain-angle)
@@ -98,8 +101,16 @@ https://github.com/djpadbit/Sound-Physics/releases/tag/1.0.10-1 (select the [Sou
 * If you switched off shaders, set video settings -> performance -> `Fast Render` to `ON`.
 
 ## Updating from an older version
+### Reinstallation
+
 To update the modpack, simply repeat the installation process. **DO NOT** try to unzip the modpack and override old files with the new ones, this break things!
+
+### Moving save files
+
 Then move your `saves` folder from your old instance folder to the new one.
+
+### Moving waypoints and map caches
+
 If you want to move minimap caches and waypoints, move all folders that start with `Xaero` as well.
 
 ## FAQs
