@@ -12,7 +12,6 @@ The installing can take **10-30 minutes**, depending on your network condition. 
 > Note: if you encounter an error with message `failed to commit instance even after multiple retries. it is being blocked by something` at the end of the installation, you don't have to try again, go to the instance folder, click on the folder named `_MMC_TEMP`, now find the folder with the most recent modification date (most probably you will only see one folder, that's it, copy it out of the _MMC_TEMP folder and rename it to GreedyCraft. Then open your MultiMC again and you should be able to see it. Don't forget to delete the _MMC_TEMP folder afterwards.
 
 ### ~~Install Optifine~~:
-~~Optifine is required for this modpack and not installing it can result in very low FPS and bad experience. Due to curseforge limitations you have to manually install optifine.~~
 
 **IN VERSION 1.29.0 AND ABOVE, Optifine is automatically downloaded by ModDirector so you don't have to install optifine by yourself.** Make sure you have a good network connection when launching the modpack for the first time!
 
