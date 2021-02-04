@@ -1,3 +1,9 @@
+## Navigate
+* [Installation Guide](#greedycraft-installation-guide)
+* [Less than 12GB RAM solution](#try-these-steps!)
+* [Updating from an older version](#updating-from-an-older-version)
+* [Frequently Asked Questions](#faqs)
+
 ## GreedyCraft Installation Guide
 First, **It's not recommended to use** the new curseforge launcher to install this modpack because it's currently unstable and when importing a very large modpack like this it either freezes or crashes.
 
