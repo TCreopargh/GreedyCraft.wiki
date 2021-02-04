@@ -78,6 +78,7 @@ https://github.com/djpadbit/Sound-Physics/releases/tag/1.0.10-1 (select the [Sou
 * **If above methods don't work for you**, turn off shaders before the game starts. This modpack has shaders enabled by default and some PCs just can't handle it. Switching shaderpacks in-game is possible, but it makes the game freeze for a long time and can cause glitch if you don't restart the game. It is suggested to remove shaderpacks when outside the game, an easy way is to just remove the shaders folder. But it's suggested to go to instances/GreedyCraft/minecraft (your modpack instance folder), find `optionsshaders.txt` , find `shaderPack=` and clear everything in the same line after the equal mark.
 * Try to allocate less memory to the modpack. If your system occupies too much memory the above RAM allocation recommendations might not work for you. Go to the place where you set the RAM allocation and decrease both min and max values with a step of 512M, if it still doesn't work decrease again.
 * Decrease your render distance. High render distance tremendously increases RAM usage and makes your game laggy. If you encounter RAM related crashes and / or low FPS, decrease render distance in your video settings.
+* If you switched off shaders, set video settings -> performance -> `Fast Render` to `ON`.
 
 ## Updating the Modpack
 To update the modpack, simply repeat the installation process. **DO NOT** try to unzip the modpack and override old files with the new ones, this break things!
