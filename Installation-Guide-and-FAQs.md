@@ -1,14 +1,33 @@
-## Navigate
+## Navigation
 * [Installation Guide](#greedycraft-installation-guide)
-* [Less than 12GB RAM solution](#try-these-steps)
+  * [Installing modpack with MultiMC](#installing-modpack-with-multimc)
+  * [~~Install Optifine~~ (No longer required)](#install-optifine)
+  * [Allocate Memory and Fill in JVM Arguments](#allocate-memory-and-fill-in-jvm-arguments)
+  * [Less than 12GB RAM solution](#try-these-steps)
 * [Updating from an older version](#updating-from-an-older-version)
 * [Frequently Asked Questions](#faqs)
+  * [I can finally play the game but it's very laggy!](#i-can-finally-play-the-game-but-its-very-laggy)
+  * [Some blocks disappear when I view them from a certain angle!](#some-blocks-disappear-when-i-view-them-from-a-certain-angle)
+  * [How do I switch between POVs?](#how-do-i-switch-between-povs)
+  * [Sometimes music stop playing!](#sometimes-music-stop-playing)
+  * [I need help on how to progress in the game!](#i-need-help-on-how-to-progress-in-the-game)
+  * [I need help on a specific mod or item!](#i-need-help-on-a-specific-mod-or-item)
+  * [My game keeps crashing!](#my-game-keeps-crashing)
+  * [Sometimes I can't interact with any block and when I look at a block it says "Waiting for Server..."](#sometimes-i-cant-interact-with-any-block-and-when-i-look-at-a-block-it-says-waiting-for-server)
+  * [My graphics are not displaying properly!](#my-graphics-are-not-displaying-properly)
+  * [How to enable cheats?](#how-to-enable-cheats)
+  * [I see strange texts in the game!](#i-see-strange-texts-in-the-game)
+  * [I don't like the look of the default shader!](#i-dont-like-the-look-of-the-default-shader)
+  * [When will there be a server pack?](#when-will-there-be-a-server-pack)
+  * [I have other problems not listed above!](#i-have-other-problems-not-listed-above)
 
 ## GreedyCraft Installation Guide
 First, **It's not recommended to use** the new curseforge launcher to install this modpack because it's currently unstable and when importing a very large modpack like this it either freezes or crashes.
 
 Instead, we use **MultiMC** to install the modpack. It can be downloaded here: https://multimc.org/ 
 Both release and development versions should be ok.
+
+### Installing modpack with MultiMC
 
 Open your MultiMC, set up the launcher, select the language etc, until you come to this interface:
 ![Imgur](https://imgur.com/eFidUKS.png)
