@@ -45,6 +45,7 @@ The installing can take **10-30 minutes**, depending on your network condition. 
 ### Installing with another launcher
 MultiMC is recommended, but if you really want to install with another launcher, please make sure you fill in the recommended JVM arguments.
 Different launchers may have different ways to fill in JVM arguments, just look for "Java arguments" or "JVM arguments" in their settings. Once you find the place, copy the arguments [Here](#recommended-jvm-arguments) and paste it in the text box.
+Note: Some launchers might not automatically download resource packs in the manifest from curseforge. If you find out the inventory GUI is not black after installation, please re-install the modpack with MultiMC.
 
 ### ~~Install Optifine~~:
 
