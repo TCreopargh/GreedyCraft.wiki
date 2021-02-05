@@ -1,6 +1,7 @@
 ## Navigation
 * [Installation Guide](#greedycraft-installation-guide)
   * [Installing modpack with MultiMC](#installing-modpack-with-multimc)
+  * [Installing with another launcher](#installing-with-another-launcher)
   * [~~Install Optifine~~ (No longer required)](#install-optifine)
   * [Allocate Memory and Fill in JVM Arguments](#allocate-memory-and-fill-in-jvm-arguments)
   * [Less than 12GB RAM solution](#if-you-have-less-than-or-equal-to-12gb-ram)
@@ -41,6 +42,10 @@ Now simply **Drag** the zip file you just downloaded into this window to start i
 The installing can take **10-30 minutes**, depending on your network condition. It may be stuck on "resolving mod ids" for a long time but eventually it will progress forward.
 > Note: if you encounter an error with message `failed to commit instance even after multiple retries. it is being blocked by something` at the end of the installation, you don't have to try again, go to the instance folder, click on the folder named `_MMC_TEMP`, now find the folder with the most recent modification date (most probably you will only see one folder, that's it, copy it out of the _MMC_TEMP folder and rename it to GreedyCraft. Then open your MultiMC again and you should be able to see it. Don't forget to delete the _MMC_TEMP folder afterwards.
 
+### Installing with another launcher
+MultiMC is recommended, but if you really want to install with another launcher, please make sure you fill in the recommended JVM arguments.
+Different launchers may have different ways to fill in JVM arguments, just look for "Java arguments" or "JVM arguments" in their settings. Once you find the place, copy the arguments [Here](#recommended-jvm-arguments) and paste it in the text box.
+
 ### ~~Install Optifine~~:
 
 **IN VERSION 1.29.0 AND ABOVE, Optifine is automatically downloaded by ModDirector so you don't have to install optifine by yourself.** Make sure you have a good network connection when launching the modpack for the first time!
@@ -72,6 +77,7 @@ For how much memory to allocate, see this list:
 >>**Step 4**: `Find out how much RAM` you have Look for a line titled, “Installed RAM.” This will tell you how much RAM your PC currently has installed.
 
 * Then, **fill out your Java arguments**. This set of JVM arguments are designed for this modpack, so paste them into the box below `Java arguments` (make sure you copied all of them): 
+#### Recommended JVM arguments
 ```
 -Xss4M -Dfile.encoding=GBK -XX:+AggressiveOpts -XX:+UseConcMarkSweepGC -XX:+UseParNewGC -XX:+CMSConcurrentMTEnabled -XX:ParallelGCThreads=8 -Dsun.rmi.dgc.server.gcInterval=1800000 -XX:+UnlockExperimentalVMOptions -XX:+ExplicitGCInvokesConcurrent -XX:MaxGCPauseMillis=50 -XX:+AlwaysPreTouch -XX:+UseStringDeduplication -Dfml.ignorePatchDiscrepancies=true -Dfml.ignoreInvalidMinecraftCertificates=true -XX:-OmitStackTraceInFastThrow -XX:+OptimizeStringConcat -XX:+UseAdaptiveGCBoundary -XX:NewRatio=3 -Dfml.readTimeout=90 -XX:+UseFastAccessorMethods -XX:CMSInitiatingOccupancyFraction=75 -XX:+CMSScavengeBeforeRemark -XX:+UseCMSInitiatingOccupancyOnly
 ```
