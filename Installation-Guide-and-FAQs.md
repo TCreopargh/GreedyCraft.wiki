@@ -33,6 +33,8 @@ First, **It's not recommended to use** the new curseforge launcher to install th
 Instead, we use **MultiMC** to install the modpack. It can be downloaded here: https://multimc.org/ 
 Both release and development versions should be ok.
 
+To download the modpack zip, don't click on the curseforge anvil button on the download page. Click on the latest modpack version and you can then find a "download" button.
+
 ### Installing modpack with MultiMC
 
 Open your MultiMC, set up the launcher, select the language etc, until you come to this interface:
