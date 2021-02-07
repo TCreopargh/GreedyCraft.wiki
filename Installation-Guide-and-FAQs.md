@@ -4,6 +4,7 @@
   * [Installing with another launcher](#installing-with-another-launcher)
   * [~~Install Optifine~~ (No longer required)](#install-optifine)
   * [Allocate Memory and Fill in JVM Arguments](#allocate-memory-and-fill-in-jvm-arguments)
+  * [Extra steps required for AMD GPU or Integrated Graphics](#if-you-are-using-an-amd-gpu-or-integrated-graphics)
   * [Less than 12GB RAM solution](#if-you-have-less-than-or-equal-to-12gb-ram)
 * [Updating from an older version](#updating-from-an-older-version)
   * [Reinstallation](#reinstallation)
@@ -101,6 +102,12 @@ the Mojang logo shows up), try to go to these sites, download the mods and put t
 https://optifine.net/adloadx?f=OptiFine_1.12.2_HD_U_G5.jar
 https://github.com/djpadbit/Sound-Physics/releases/tag/1.0.10-1 (select the [Sound-Physics-1.12.2-1.0.10-1.jar](https://github.com/djpadbit/Sound-Physics/releases/download/1.0.10-1/Sound-Physics-1.12.2-1.0.10-1.jar))
 
+### If you are using an AMD GPU or Integrated Graphics
+(Note: only do this if you are using an AMD Graphic Card, not AMD CPU)
+(If you use Integrated graphics also do this step)
+**After joining a world, press F8, set `Nvidia GPU` to false.**
+Not doing so might cause graphic problems.
+
 ### If you have less than or equal to 12GB RAM
 #### OR your game crashes to your desktop during loading or normal gameplay (If you game crashes directly and don't show up a VanillaFix crash screen, it's because your game runs out of memory)
 ### Try these steps!
@@ -145,6 +152,7 @@ If you want to move minimap caches and waypoints, move all folders that start wi
 
 ### Some blocks disappear when I view them from a certain angle!
 * Before you do the following steps, try updating your GPU driver, it might be because of your graphic card driver is out of date.
+* **If you are not using an Nvidia GPU, press F8 in-game (or go to BetterFoliage's mod settings) and set `Nvidia GPU` to `false`.**
 * Your graphic card probably is not compatible with the Vertex Buffer Objects (VBOs). To fix this, go to your video settings and set `useVBOs` to off.
 * If the problem persists, go to video settings -> performance and set `Render Regions` to off.
 * The game optimizes rendering of certain tiles and entities so that they aren't rendered when you can't see them. if they disappear when you can still see them, go to Mod settings -> Entity Culling and increase the difference values.
