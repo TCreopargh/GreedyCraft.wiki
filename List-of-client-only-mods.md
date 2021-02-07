@@ -88,3 +88,4 @@ The version here may not match the actual version of the mod in the modpack, but
  * CustomBackgrounds-MC1.12(1.1.1)
  * CustomSkinLoader_Forge-14.13-SNAPSHOT-199
  * CustomMainMenu-MC1.12.2(2.0.9.1)
+ * Blur-1.0.4-14
