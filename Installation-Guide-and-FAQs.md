@@ -24,7 +24,7 @@
   * [How to enable cheats?](#how-to-enable-cheats)
   * [I see strange texts in the game!](#i-see-strange-texts-in-the-game)
   * [I don't like the look of the default shader!](#i-dont-like-the-look-of-the-default-shader)
-  * [My game freezes when it says "Cleaning memory..."](my-game-freezes-when-it-says-cleaning-memory)
+  * [My game freezes when it says "Cleaning memory..."](#my-game-freezes-when-it-says-cleaning-memory)
   * [When will there be a server pack?](#when-will-there-be-a-server-pack)
   * [I have other problems not listed above!](#i-have-other-problems-not-listed-above)
 
