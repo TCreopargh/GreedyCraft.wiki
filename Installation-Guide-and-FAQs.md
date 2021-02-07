@@ -24,6 +24,7 @@
   * [How to enable cheats?](#how-to-enable-cheats)
   * [I see strange texts in the game!](#i-see-strange-texts-in-the-game)
   * [I don't like the look of the default shader!](#i-dont-like-the-look-of-the-default-shader)
+  * [My game freezes when it says "Cleaning memory..."](my-game-freezes-when-it-says-cleaning-memory)
   * [When will there be a server pack?](#when-will-there-be-a-server-pack)
   * [I have other problems not listed above!](#i-have-other-problems-not-listed-above)
 
@@ -217,6 +218,9 @@ Solution: add `-Dfile.encoding=GBK` to your Java arguments if you haven't. If yo
 The default shaderpack in the modpack is [Complementary Shaders](https://www.curseforge.com/minecraft/customization/complementary-shaders), the default look of this shaderpack is semi-realistic. But if you want a much more saturated look of the game you can replace the `ComplementaryShaders_(version).zip.txt` in the `shaderpacks` folder with another txt file in the same folder called `TCreoparghs_custom_shader_profile`. This profile is not so realistic but the graphics are much more bright and saturated.
 
 Complementary shaders provides support for modded dimensions, night vision, compatibility mode etc and is the best shaderpack for heavily modded environment imo, but if you prefer other shaderpacks (SEUS, Sildur's, etc) you can use them instead, but you might encounter incompatibilities or glitches, don't submit shader related bugs if you are not using the default shader.
+
+### My game freezes when it says "Cleaning memory..."
+It's because you didn't fill in the recommended JVM arguments. Please follow this guide to install your game.
 
 ### When will there be a server pack?
 The modpack is too big to run on most servers and probably only expensive dedicated servers can handle it. But if this project gets enough attention and the latest version is proved by the community to be stable, I will begin to work on a server pack.
