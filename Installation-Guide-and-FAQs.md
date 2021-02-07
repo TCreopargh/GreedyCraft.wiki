@@ -104,8 +104,11 @@ https://github.com/djpadbit/Sound-Physics/releases/tag/1.0.10-1 (select the [Sou
 
 ### If you are using an AMD GPU or Integrated Graphics
 (Note: only do this if you are using an AMD Graphic Card, not AMD CPU)
+
 (If you use Integrated graphics also do this step)
+
 **After joining a world, press F8, set `Nvidia GPU` to false.**
+
 Not doing so might cause graphic problems.
 
 ### If you have less than or equal to 12GB RAM
