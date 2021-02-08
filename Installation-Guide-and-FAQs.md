@@ -167,6 +167,7 @@ If you want to move minimap caches and waypoints, move all folders that start wi
 * If there are too many entities the game will lag for sure. There's an item that you can use to clear all entities on the top right of the quest menu. Back up your game before using!
 * Try turning off shaders if you don't have a good enough graphic card. Turning off shaders in-game can cause the game to freeze for a long time. It's recommended to close the game, use above methods (under the title `If you have less than 12GB RAM`) to remove shaders when outside the game, and then restart the game.
 * Uninstall resource packs. Make sure to only uninstall resource packs starting with "Default Improved" because all other resource packs don't significantly affect performance and are necessary for an immersive game play.
+* Decrease your display resolution in game, especially if you are using a 2k or 4k monitor. Trust me, 1080p is enough.
 * Descrease your render distance. This increases a lot of FPS but makes exploration less fun.
 * Although it's not recommended, you can set the overall graphics from `fancy` to `fast` if your PC still can't handle it. This makes you able to X-ray through leaves because leaves are solid blocks now but can still be walked into, please don't abuse it.
 * If you encounter lag only when looking towards a specific direction, it might be because there are a lot of tile entities (spawners, machines, etc) in that direction. Large dungeons are known to cause lag when looking at, so don't set your base near a large dungeon.
