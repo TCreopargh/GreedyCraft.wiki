@@ -124,7 +124,8 @@ Not doing so might cause graphic problems.
 
 ### Using OpenJ9 to decrease memory usage (Optional)
 **Note: Only use openJ9 if your RAM is not enough**.
-With the OpenJ9 java implementation, RAM usage can be decreased by around 1GB. It can be used if you have less than 12GB of RAM and can't smoothly run the pack due to memory issues. However OpenJ9 is not fully tested with this pack and might cause issues.
+
+With the OpenJ9 java implementation, RAM usage can be decreased by around 1GB. It can be used if you have less than 12GB of RAM and can't smoothly run the pack due to memory issues. However **OpenJ9 is not fully tested with this pack and might cause issues**.
 
 It's known that with some launchers, Using openJ9 will cause the game fail to load. (A crash screen is displayed and tells you that AbyssalCraft caused the problem). If this happens, try a different launcher, or don't use OpenJ9 if you can already play the pack without it.
 
