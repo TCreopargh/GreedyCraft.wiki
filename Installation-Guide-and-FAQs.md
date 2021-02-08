@@ -128,6 +128,7 @@ Not doing so might cause graphic problems.
 With the OpenJ9 java implementation, RAM usage can be decreased by around 1GB. It can be used if you have less than 12GB of RAM and can't smoothly run the pack due to memory issues. However **OpenJ9 is not fully tested with this pack and might cause issues**. That's why you should only use it when you are facing a low memory problem.
 
 It's known that with some launchers, Using openJ9 will cause the game fail to load. (A crash screen is displayed and tells you that AbyssalCraft caused the problem). If this happens, try a different launcher, or don't use OpenJ9 if you can already play the pack without it.
+**Note**: Both curseforge launcher and MultiMC are known to work with OpenJ9.
 
 **OpenJ9 does NOT increase your FPS.** But it might do so if you are constantly having high RAM usage or your RAM isn't enough.
 
