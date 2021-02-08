@@ -134,6 +134,9 @@ It's known that with some launchers, Using openJ9 will cause the game fail to lo
 **Download**: go to [https://adoptopenjdk.net/?variant=openjdk8&jvmVariant=hotspot](https://adoptopenjdk.net/?variant=openjdk8&jvmVariant=hotspot), select `OpenJDK 8 (LTS)` under "Choose a Version" and `OpenJ9` under "Choose a JVM". Then download the latest version. Now install the package, make sure to remember where it's installed.
 
 **Install**: (with MultiMC) Click on `Settings`, then click `Java` in the sidebar, click on the three dots after `Java Path` and navigate to `(OpenJ9 install location)/AdoptOpenJDK/jdk-8.0.282.8-openj9 (Might vary depending on the version you are using)/jre/bin/javaw.exe`. Then launch the modpack.
+**Note: If you have set the Java location in instance options, it overrides the global settings. Change it in `Edit instance` -> `Settings` -> `Java Path`.
+
+If you are not sure which JVM the game actually uses, open your task manager after starting the game, if you are using OpenJ9 the minecraft program should be named `OpenJDK Platform binary`, otherwise you are not using openJ9, please check if instance settings has overridden the global setting.
 
 If modpack crashes during loading, switch back to official Java. For how to set which java to use on other launchers, make use of google.
 
