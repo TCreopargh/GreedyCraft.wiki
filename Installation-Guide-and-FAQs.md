@@ -6,6 +6,7 @@
   * [Allocate Memory and Fill in JVM Arguments](#allocate-memory-and-fill-in-jvm-arguments)
   * [Extra steps required for AMD GPU or Integrated Graphics](#if-you-are-using-an-amd-gpu-or-integrated-graphics)
   * [Less than 12GB RAM solution](#if-you-have-less-than-or-equal-to-12gb-ram)
+  * [Using OpenJ9 to decrease memory usage (Optional)](#using-openj9-to-decrease-memory-usage-optional)
 * [Updating from an older version](#updating-from-an-older-version)
   * [Reinstallation](#reinstallation)
   * [Moving save files](#moving-save-files)
@@ -66,7 +67,7 @@ For how much memory to allocate, see this list:
 * **16GB** physical RAM - Allocate `10GB`
 * **12GB** physical RAM - Allocate `8GB`
 * **10GB** physical RAM - Allocate `7GB`
-* **8GB** physical RAM - You probably can't play, but if you want to have a try anyway, allocate `6.5-7GB`
+* **8GB** physical RAM - You probably can't play, but if you want to have a try anyway, allocate `6.5-7GB`. If it can' run try using [OpenJ9](#using-openj9-to-decrease-memory-usage-optional)
 * **Less than 8GB**: Don't try it, give up.
 
 **Note: 1GB = 1024MB**. *if it suggests you to allocate 10GB you should put `10240` in both of min and max boxes.*
@@ -121,6 +122,22 @@ Not doing so might cause graphic problems.
 * Decrease your render distance. High render distance tremendously increases RAM usage and makes your game laggy. If you encounter RAM related crashes and / or low FPS, decrease render distance in your video settings.
 * If you switched off shaders, set video settings -> performance -> `Fast Render` to `ON`.
 
+### Using OpenJ9 to decrease memory usage (Optional)
+**Note: Only use openJ9 if your RAM is not enough**.
+With the OpenJ9 java implementation, RAM usage can be decreased by around 1GB. It can be used if you have less than 12GB of RAM and can't smoothly run the pack due to memory issues. However OpenJ9 is not fully tested with this pack and might cause issues.
+
+It's known that with some launchers, Using openJ9 will cause the game fail to load. (A crash screen is displayed and tells you that AbyssalCraft caused the problem). If this happens, try a different launcher, or don't use OpenJ9 if you can already play the pack without it.
+
+**OpenJ9 does NOT increase your FPS.** But it might do so if you are constantly having high RAM usage or your RAM isn't enough.
+
+**Download**: go to [https://adoptopenjdk.net/?variant=openjdk8&jvmVariant=hotspot](https://adoptopenjdk.net/?variant=openjdk8&jvmVariant=hotspot), select `OpenJDK 8 (LTS)` under "Choose a Version" and `OpenJ9` under "Choose a JVM". Then download the latest version. Now install the package, make sure to remember where it's installed.
+
+**Install**: (with MultiMC) Click on `Settings`, then click `Java` in the sidebar, click on the three dots after `Java Path` and navigate to `(OpenJ9 install location)/AdoptOpenJDK/jdk-8.0.282.8-openj9 (Might vary depending on the version you are using)/jre/bin/javaw.exe`. Then launch the modpack.
+
+If modpack crashes during loading, switch back to official Java. For how to set which java to use on other launchers, make use of google.
+
+Note: The recommended JVM arguments should also work with OpenJ9 without a problem, make sure you use them.
+
 ## Updating from an older version
 ### Reinstallation
 
@@ -150,6 +167,7 @@ If you want to move minimap caches and waypoints, move all folders that start wi
 * If you encounter lag only when looking towards a specific direction, it might be because there are a lot of tile entities (spawners, machines, etc) in that direction. Large dungeons are known to cause lag when looking at, so don't set your base near a large dungeon.
 * Make sure you have optifine installed. You can tell if optifine is installed by looking into your video settings and search for a "Shaderpacks" option. if there isn't one, you don't have optifine installed.
 * If you switched off shaders, set video settings -> performance -> `Fast Render` to `ON`.
+* Use [OpenJ9](#using-openj9-to-decrease-memory-usage-optional) and see if it helps, but it might only help when your RAM usage on the top left is really high.
 
 **Note**: render distance can affect your FPS greatly. The default render distance is 7 which is playable, if you don't get enough FPS, set it lower (but don't go below 5 because it will become unplayable) if you think you have enough FPS you can set it a little higher, but don't go above 10 if your computer is not an absolute beast.
 
@@ -198,7 +216,11 @@ This is because the server can't maintain its TPS, ticks per second (and yes, si
 ### Help! My modpack takes way too long to load / it stucks when loading and is not responding
 Normally the modpack takes **10-20 mins** to load, depending on your  computer's specs. You can actually tell the problem by looking at where the progress bar stucks.
 * **Stuck before 80%**: There are a few places where the progress bar will stuck for a few minutes, this is normal. But if it doesn't progress after 7 minutes, it might because a mod is checking for update and your network is blocked. If this happens restart the game.
-* **Stuck after 80%, or more specifically at around 95%**: You don't have enough RAM for the game to load so it has to garbage collect every time it loads a small bit of data, which makes the progress extremely slowly or don't move at all. Increase your memory allocation, also increase your virtual memory and try again. **Make sure you are using the latest Java version**, if it is already the latest, try OpenJ9. **If all of above don't work for you try to remove the JVM arguments you just filled in.** If this fixes it, look for alternative optimized JVM arguments that uses G1GC on the Internet and turn off (or decrease the frequency of) auto memory cleaning by clicking `Mod options` in esc menu, search for `Memory Cleaner` and click `config` -> `Auto Cleanup` -> set `Enable Automatic Cleanup` to false.
+* **Stuck after 80%, or more specifically at around 95%**: 
+  * You probably don't have enough RAM for the game to load so it has to garbage collect every time it loads a small bit of data, which makes the progress extremely slowly or don't move at all. Increase your memory allocation, also increase your virtual memory and try again. 
+  * **Make sure you are using the latest Java version**, if it is already the latest, try [OpenJ9](#using-openj9-to-decrease-memory-usage-optional). 
+  * **If all of above don't work for you try to remove the JVM arguments you just filled in.** If this fixes it, look for alternative optimized JVM arguments that uses G1GC on the Internet and turn off (or decrease the frequency of) auto memory cleaning by clicking `Mod options` in esc menu, search for `Memory Cleaner` and click `config` -> `Auto Cleanup` -> set `Enable Automatic Cleanup` to false.
+  * If it still doesn't work... I'm sorry I don't know what to do either. Reinstalling your system might help.
 * **Stuck at 100% or the black screen after 100%**: Your computer has a connection problem with Mojang services. If you're on windows, try to close the game until a window pops up saying the app is not responding. Click on "Check for a solution" and it should be fixed. If it didn't, restart the game. If the problem still persists, disconnect your computer from Internet and play this game, because Mojang services are probably down.
 * **Help! I still get memory issues even though I tried all fixes above**: If you don't have more than 16GB of RAM, try to install more RAM on your computer. If you have more than 16GB of RAM and still get crashes no matter what, consider reinstalling your system.
 
