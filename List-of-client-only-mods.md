@@ -6,6 +6,8 @@ Note: I don't make sure this list is 100% correct, if you find the list missing 
 
 The version here may not match the actual version of the mod in the modpack, but no matter what version a mod is, a client only mod is always a client only mod (99.99% of the time)
 
+ * Optifine (apparantly)
+ * Sound-Physics
  * soundsystemreloader(1.0.0)
  * FpsReducer-mc1.12.2-1.18
  * jeivillagers-1.12(1.0.2)
