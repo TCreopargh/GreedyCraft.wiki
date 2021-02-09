@@ -5,7 +5,10 @@ Here is a list of client only mods in the modpack that I've gathered, which migh
 Note: I don't make sure this list is 100% correct, if you find the list missing mods or containing not client only mods please let me know!
 
 The version here may not match the actual version of the mod in the modpack, but no matter what version a mod is, a client only mod is always a client only mod (99.99% of the time)
+
 Note: some of these mods might only present in older versions or the original language version. If you can't find a mod listed below, just skip it.
+
+Also don't try to delete mods from curseforge launcher, this launcher also deletes all of its dependencies which might be required for another mod. 
 
  * Optifine (apparantly)
  * Sound-Physics
