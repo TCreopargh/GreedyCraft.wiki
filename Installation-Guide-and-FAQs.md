@@ -31,6 +31,10 @@
   * [I have other problems not listed above!](#i-have-other-problems-not-listed-above)
 
 ## GreedyCraft Installation Guide
+
+## IMPORTANT NOTE
+** Do NOT enable Vsync. It might make your game stuck at 95% for a second time.**
+
 First, **It's not recommended to use** the new curseforge launcher to install this modpack because it's currently unstable and when importing a very large modpack like this it either freezes or crashes.
 
 Instead, we use **MultiMC** to install the modpack. It can be downloaded here: https://multimc.org/ 
@@ -223,6 +227,7 @@ This is because the server can't maintain its TPS, ticks per second (and yes, si
 Normally the modpack takes **10-20 mins** to load, depending on your  computer's specs. You can actually tell the problem by looking at where the progress bar stucks.
 * **Stuck before 80%**: There are a few places where the progress bar will stuck for a few minutes, this is normal. But if it doesn't progress after 7 minutes, it might because a mod is checking for update and your network is blocked. If this happens restart the game.
 * **Stuck after 80%, or more specifically at around 95%**: 
+  * Disable Vsync. If you have enabled Vsync before, grab options.txt and optionsof.txt from the modpack zip to your instance folder and override the existing ones.
   * You probably don't have enough RAM for the game to load so it has to garbage collect every time it loads a small bit of data, which makes the progress extremely slowly or don't move at all. Increase your memory allocation, also increase your virtual memory and try again. 
   * **Make sure you are using the latest Java version**, if it is already the latest, try [OpenJ9](#using-openj9-to-decrease-memory-usage-optional).
   * Try a different launcher. If you have trouble with MultiMC try GDLauncher.
