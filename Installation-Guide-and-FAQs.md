@@ -92,7 +92,7 @@ For how much memory to allocate, see this list:
 -Xss4M -Dfile.encoding=GBK -XX:+AggressiveOpts -XX:+UseConcMarkSweepGC -XX:+UseParNewGC -XX:+CMSConcurrentMTEnabled -XX:ParallelGCThreads=8 -Dsun.rmi.dgc.server.gcInterval=1800000 -XX:+UnlockExperimentalVMOptions -XX:+ExplicitGCInvokesConcurrent -XX:MaxGCPauseMillis=50 -XX:+AlwaysPreTouch -XX:+UseStringDeduplication -Dfml.ignorePatchDiscrepancies=true -Dfml.ignoreInvalidMinecraftCertificates=true -XX:-OmitStackTraceInFastThrow -XX:+OptimizeStringConcat -XX:+UseAdaptiveGCBoundary -XX:NewRatio=3 -Dfml.readTimeout=90 -XX:+UseFastAccessorMethods -XX:CMSInitiatingOccupancyFraction=75 -XX:+CMSScavengeBeforeRemark -XX:+UseCMSInitiatingOccupancyOnly
 ```
 Note: not using these arguments might make your game very laggy, or run out of memory.
-It is also recommended to set the window size of the game to your monitor's resolution. Click on the `Game windows` tag on the top and check `Start Minecraft maximized`. Also set the Windows height and width to match your screen. (usually 1920 * 1080)
+It is also recommended to set the window size of the game to your monitor's resolution. Click on the `Game windows` tag on the top and set the Windows height and width to match your screen. (usually 1920 * 1080)
 
 After all of these steps your screen should look like this:
 ![](https://i.imgur.com/TGUJY2m.png)
@@ -228,6 +228,7 @@ Normally the modpack takes **10-20 mins** to load, depending on your  computer's
 * **Stuck before 80%**: There are a few places where the progress bar will stuck for a few minutes, this is normal. But if it doesn't progress after 7 minutes, it might because a mod is checking for update and your network is blocked. If this happens restart the game.
 * **Stuck after 80%, or more specifically at around 95%**: 
   * Disable Vsync. If you have enabled Vsync before, grab options.txt and optionsof.txt from the modpack zip to your instance folder and override the existing ones.
+  * Don't maximize your game. You can change whether to maximize your game in your launcher settings.
   * You probably don't have enough RAM for the game to load so it has to garbage collect every time it loads a small bit of data, which makes the progress extremely slowly or don't move at all. Increase your memory allocation, also increase your virtual memory and try again. 
   * **Make sure you are using the latest Java version**, if it is already the latest, try [OpenJ9](#using-openj9-to-decrease-memory-usage-optional).
   * Try a different launcher. If you have trouble with MultiMC try GDLauncher.
