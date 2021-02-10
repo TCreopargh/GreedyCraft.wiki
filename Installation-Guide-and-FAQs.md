@@ -32,7 +32,7 @@
 
 ## GreedyCraft Installation Guide
 
-## IMPORTANT NOTE
+### IMPORTANT NOTE
 ** Do NOT enable Vsync. It might make your game stuck at 95% for a second time.**
 
 First, **It's not recommended to use** the new curseforge launcher to install this modpack because it's currently unstable and when importing a very large modpack like this it either freezes or crashes.
