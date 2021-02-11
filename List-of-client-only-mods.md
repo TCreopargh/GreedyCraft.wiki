@@ -12,7 +12,6 @@ Also don't try to delete mods from curseforge launcher, this launcher also delet
 
  * Optifine (apparantly)
  * Sound-Physics
- * InvMove-1.12.2-0.4.6
  * soundsystemreloader(1.0.0)
  * FpsReducer-mc1.12.2-1.18
  * jeivillagers-1.12(1.0.2)
