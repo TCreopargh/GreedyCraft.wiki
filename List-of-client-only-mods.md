@@ -46,7 +46,6 @@ Also don't try to delete mods from curseforge launcher, this launcher also delet
  * BetterAdvancements(0.1.0.77)
  * WorldSelectionAdvanced-02
  * BetterFoliage-MC1.12(2.3.1)
- * lesslag-1.0-1.12.2
  * TieredTooltips-2.0.0
  * ColouredTooltips(1.0.7)
  * Unifine-1.12.2-0.1.0
