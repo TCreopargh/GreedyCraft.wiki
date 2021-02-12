@@ -49,7 +49,7 @@ Notice for server pack makers: these folders need to be copied to the server pac
  * BetterAdvancements(0.1.0.77)
  * WorldSelectionAdvanced-02
  * BetterFoliage-MC1.12(2.3.1)
- * TieredTooltips-2.0.0
+ * TieredTooltips-2.0.0 // Note! This mod is client side, but it can be safely installed on a server and does nothing on server. However please keep this mod on the server because not installing it breaks existing scripts.
  * ColouredTooltips(1.0.7)
  * Unifine-1.12.2-0.1.0
  * ShoulderSurfing(1.15.1)
