@@ -10,6 +10,9 @@ Note: some of these mods might only present in older versions or the original la
 
 Also don't try to delete mods from curseforge launcher, this launcher also deletes all of its dependencies which might be required for another mod. 
 
+Notice for server pack makers: these folders need to be copied to the server pack instance folder as well:
+**addons, config, patchouli-books, scripts, structures**, also mods of course
+
  * Optifine (apparantly)
  * Sound-Physics
  * soundsystemreloader(1.0.0)
