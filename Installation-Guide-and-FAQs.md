@@ -227,6 +227,7 @@ This is because the server can't maintain its TPS, ticks per second (and yes, si
 Normally the modpack takes **10-20 mins** to load, depending on your  computer's specs. You can actually tell the problem by looking at where the progress bar stucks.
 * **Stuck before 80%**: There are a few places where the progress bar will stuck for a few minutes, this is normal. But if it doesn't progress after 7 minutes, it might because a mod is checking for update and your network is blocked. If this happens restart the game.
 * **Stuck after 80%, or more specifically at around 95%**: 
+  * Set the priority of minecraft (or Java) to "real time" in task manager.
   * Disable Vsync. If you have enabled Vsync before, reinstall the modpack and make sure not to enable Vsync again.
   * Don't maximize your game. You can change whether to maximize your game in your launcher settings.
   * You probably don't have enough RAM for the game to load so it has to garbage collect every time it loads a small bit of data, which makes the progress extremely slowly or don't move at all. Increase your memory allocation, also increase your virtual memory and try again. 
