@@ -90,7 +90,6 @@ Notice for server pack makers: these folders need to be copied to the server pac
  * Sound-Physics
  * soundsystemreloader(1.0.0)
  * SplashAnimation-0.2.1
- * StuffASockInIt-1.12.2-1.1.32
  * tc6aspects4jei-0.0.2a
  * ThaumicJEI(1.6.0-27)
  * TieredTooltips-2.0.0 // Note! This mod is client side, but it can be safely installed on a server and does nothing on server. However please keep this mod on the server because not installing it breaks existing scripts.
