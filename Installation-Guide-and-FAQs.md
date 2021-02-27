@@ -177,6 +177,7 @@ If you want to move minimap caches and waypoints, move all folders that start wi
 * If you encounter lag only when looking towards a specific direction, it might be because there are a lot of tile entities (spawners, machines, etc) in that direction. Large dungeons are known to cause lag when looking at, so don't set your base near a large dungeon.
 * Make sure you have optifine installed. You can tell if optifine is installed by looking into your video settings and search for a "Shaderpacks" option. if there isn't one, you don't have optifine installed.
 * If you switched off shaders, set video settings -> performance -> `Fast Render` to `ON`.
+  * Note: If you don't want to turn off shaders, open the shaderpacks folder, there is a "Potato PC" profile which has the least amount of details possible. There is also a guide on how to use this profile.
 * Use [OpenJ9](#using-openj9-to-decrease-memory-usage-optional) and see if it helps, but it might only help when your RAM usage on the top left is really high.
 
 **Note**: render distance can affect your FPS greatly. The default render distance is 7 which is playable, if you don't get enough FPS, set it lower (but don't go below 5 because it will become unplayable) if you think you have enough FPS you can set it a little higher, but don't go above 10 if your computer is not an absolute beast.
@@ -269,12 +270,9 @@ Complementary shaders provides support for modded dimensions, night vision, comp
 ### My game freezes when it says "Cleaning memory..."
 It's because you didn't fill in the recommended JVM arguments. Please follow this guide to install your game.
 
-### When will there be a server pack?
-The modpack is too big to run on most servers and probably only expensive dedicated servers can handle it. But if this project gets enough attention and the latest version is proved by the community to be stable, I will begin to work on a server pack.
-
-Currently if you want to play with your friends, there are some ways to open your LAN server (which can be turned on in singleplayer) to the Internet. Try to google "minecraft open lan to internet" for methods.
-
-If you really need a server pack you can make one by yourself. The list of client only mods can be found in the sidebar of this wiki.
+### How to start a GreedyCraft server?
+Download the server pack from Curseforge and it should include guides on how to start a server in it.
+For other generic information about how to start a server just ask Google.
 
 ### I have other problems not listed above!
 * Join our [discord](https://discord.gg/qYacV8KCck) for help and discussion.
