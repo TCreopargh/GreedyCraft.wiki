@@ -162,6 +162,10 @@ Then move your `saves` folder from your old instance folder to the new one.
 
 If you want to move minimap caches and waypoints, move all folders that start with `Xaero` as well.
 
+### Editing packmode
+
+If you are not playing on the default adventure mode before, go to config folder, find "packmode.cfg" and change `S:packMode=adventure` to `S:packMode=expert` or `S:packMode=casual`. Note that joining your world with a different packmode than last play will result in bad things to happen.
+
 ## FAQs
 
 ### I can finally play the game but it's very laggy!
