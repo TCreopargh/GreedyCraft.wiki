@@ -11,6 +11,7 @@
   * [Reinstallation](#reinstallation)
   * [Moving save files](#moving-save-files)
   * [Moving waypoints and map caches](#moving-waypoints-and-map-caches)
+  * [Editing Packmode](#editing-packmode)
 * [Frequently Asked Questions](#faqs)
   * [I can finally play the game but it's very laggy!](#i-can-finally-play-the-game-but-its-very-laggy)
   * [Some blocks disappear when I view them from a certain angle!](#some-blocks-disappear-when-i-view-them-from-a-certain-angle)
@@ -162,7 +163,7 @@ Then move your `saves` folder from your old instance folder to the new one.
 
 If you want to move minimap caches and waypoints, move all folders that start with `Xaero` as well.
 
-### Editing packmode
+### Editing Packmode
 
 If you are not playing on the default adventure mode before, go to config folder, find "packmode.cfg" and change `S:packMode=adventure` to `S:packMode=expert` or `S:packMode=casual`. Note that joining your world with a different packmode than last play will result in bad things to happen.
 
