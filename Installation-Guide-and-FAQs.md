@@ -117,6 +117,8 @@ https://github.com/djpadbit/Sound-Physics/releases/tag/1.0.10-1 (select the [Sou
 
 Not doing so might cause graphic problems.
 
+Also note that some AMD GPU users might encounter a problem where they can see through some blocks when viewing from a certain angle. If this happens, turn off **VBOs** in video settings. (If this doesn't happen there's no need to do so since VBOs increase frame rate when enabled)
+
 ### If you have less than or equal to 12GB RAM
 #### OR your game crashes to your desktop during loading or normal gameplay (If you game crashes directly and don't show up a VanillaFix crash screen, it's because your game runs out of memory)
 ### Try these steps!
