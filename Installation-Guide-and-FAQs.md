@@ -20,7 +20,7 @@
   * [I need help on how to progress in the game!](#i-need-help-on-how-to-progress-in-the-game)
   * [I need help on a specific mod or item!](#i-need-help-on-a-specific-mod-or-item)
   * [My game keeps crashing!](#my-game-keeps-crashing)
-  * [My game keeps crashing / turning white screen and I'm using MacOS](#my-game-keeps-crashing---turning-white-screen-and-i-m-using-macos)
+  * [My game keeps crashing / turning white screen and I'm using MacOS](#my-game-keeps-crashing--turning-white-screen-and-im-using-macos)
   * [Sometimes I can't interact with any block and when I look at a block it says "Waiting for Server..."](#sometimes-i-cant-interact-with-any-block-and-when-i-look-at-a-block-it-says-waiting-for-server)
   * [Help! My modpack takes way too long to load / it stucks when loading and is not responding](#help-my-modpack-takes-way-too-long-to-load--it-stucks-when-loading-and-is-not-responding)
   * [My graphics are not displaying properly!](#my-graphics-are-not-displaying-properly)
@@ -229,7 +229,7 @@ If you hear completely no sound (and you make sure you computer isn't muted), th
 * Restart your computer to see if it fixes the crash. This sometimes magically fixes a lot of things.
 * If you find a crash that can be reproduced by performing a specific set of actions, please report the issue on [GitHub.](https://github.com/TCreopargh/GreedyCraft/tree/curseforge/scripts)
 
-## My game keeps crashing / turning white screen and I'm using MacOS
+### My game keeps crashing / turning white screen and I'm using MacOS
 It's known that Big Sur and optifine or forge can produce a bug. https://github.com/sp614x/optifine/issues/4824
 You can:
 - Always force fullscreen (a setting in multimc)
