@@ -20,6 +20,7 @@
   * [I need help on how to progress in the game!](#i-need-help-on-how-to-progress-in-the-game)
   * [I need help on a specific mod or item!](#i-need-help-on-a-specific-mod-or-item)
   * [My game keeps crashing!](#my-game-keeps-crashing)
+  * [My game keeps crashing / turns white screen and I'm using MacOS](#my-game-keeps-crashing-turns-white-screen-and-i-m-using-macos)
   * [Sometimes I can't interact with any block and when I look at a block it says "Waiting for Server..."](#sometimes-i-cant-interact-with-any-block-and-when-i-look-at-a-block-it-says-waiting-for-server)
   * [Help! My modpack takes way too long to load / it stucks when loading and is not responding](#help-my-modpack-takes-way-too-long-to-load--it-stucks-when-loading-and-is-not-responding)
   * [My graphics are not displaying properly!](#my-graphics-are-not-displaying-properly)
@@ -227,6 +228,15 @@ If you hear completely no sound (and you make sure you computer isn't muted), th
 * If you have changed resource pack or shaders in-game, some items might not be rendered properly, and trying to load the texture of some items might lead to a crash. It's recommended to restart your modpack after changing textures.
 * Restart your computer to see if it fixes the crash. This sometimes magically fixes a lot of things.
 * If you find a crash that can be reproduced by performing a specific set of actions, please report the issue on [GitHub.](https://github.com/TCreopargh/GreedyCraft/tree/curseforge/scripts)
+
+## My game keeps crashing / turns white screen and I'm using MacOS
+It's known that Big Sur and optifine or forge can produce a bug. https://github.com/sp614x/optifine/issues/4824
+You can:
+- Always force fullscreen (a setting in multimc)
+- Use a different operating system (If you can...)
+- Switch to Amazon Correto JRE https://docs.aws.amazon.com/corretto/latest/corretto-8-ug/downloads-list.html (Recommended actual solution)
+- Update forge to 14.23.5.2855 (release on 12/19/20, latest version of forge, you can very easily change forge version in multimc) & update to Optifine G6 pre1 (Not recommended as switching optifine version might cause incompatibilities with shaders and Entity Culling etc.)
+Thanks to **Quinci** who provided the solutions above.
 
 ### Sometimes I can't interact with any block and when I look at a block it says "Waiting for Server..."
 This is because the server can't maintain its TPS, ticks per second (and yes, single player is basically your computer setting up a server called internal server and then connect to itself). This can be caused by a lot of things, the most common one is chunks are being loaded (chunk loading takes a long time in this modpack because of the complicated terrain and structures), normally if you wait for a while the server will keep up and everything goes back to normal. If you experience this issue constantly happening at your base, maybe try to disable some multiblock machines when you don't use them. If this issue persists for a very long time, please submit an issue on GitHub and provide your latest stall report (located in stall-reports folder in your Minecraft instance folder) 
