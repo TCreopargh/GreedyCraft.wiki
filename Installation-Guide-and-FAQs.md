@@ -231,11 +231,13 @@ If you hear completely no sound (and you make sure you computer isn't muted), th
 
 ### My game keeps crashing / turning white screen and I'm using MacOS
 It's known that Big Sur and optifine or forge can produce a bug. https://github.com/sp614x/optifine/issues/4824
+
 You can:
 - Always force fullscreen (a setting in multimc)
 - Use a different operating system (If you can...)
 - Switch to Amazon Correto JRE https://docs.aws.amazon.com/corretto/latest/corretto-8-ug/downloads-list.html (Recommended actual solution)
 - Update forge to 14.23.5.2855 (release on 12/19/20, latest version of forge, you can very easily change forge version in multimc) & update to Optifine G6 pre1 (Not recommended as switching optifine version might cause incompatibilities with shaders and Entity Culling etc.)
+
 Thanks to **Quinci** who provided the solutions above.
 
 ### Sometimes I can't interact with any block and when I look at a block it says "Waiting for Server..."
