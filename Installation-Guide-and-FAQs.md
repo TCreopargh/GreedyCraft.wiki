@@ -293,5 +293,6 @@ It's because you didn't fill in the recommended JVM arguments. Please follow thi
 Download the server pack from Curseforge and it should include guides on how to start a server in it.
 For other generic information about how to start a server just ask Google.
 
+
 ### I have other problems not listed above!
 * Join our [discord](https://discord.gg/qYacV8KCck) for help and discussion.
