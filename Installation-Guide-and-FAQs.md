@@ -30,6 +30,7 @@
   * [I don't like the look of the default shader!](#i-dont-like-the-look-of-the-default-shader)
   * [My game freezes when it says "Cleaning memory..."](#my-game-freezes-when-it-says-cleaning-memory)
   * [When will there be a server pack?](#when-will-there-be-a-server-pack)
+  * [I can't craft Twilight Gem / the recipe of some items don't work](#i-cant-craft-twilight-gem--the-recipe-of-some-items-dont-work)
   * [I have other problems not listed above!](#i-have-other-problems-not-listed-above)
 
 ## GreedyCraft Installation Guide
