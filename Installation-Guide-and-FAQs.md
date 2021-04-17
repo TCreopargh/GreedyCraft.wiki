@@ -293,6 +293,8 @@ It's because you didn't fill in the recommended JVM arguments. Please follow thi
 Download the server pack from Curseforge and it should include guides on how to start a server in it.
 For other generic information about how to start a server just ask Google.
 
+### I can't craft Twilight Gem / the recipe of some items don't work
+It's because the server and your client are having different packmodes. The packmode of the client can be set in [ESC Menu] - Packmodes. Note that the quest menu displays the packmode of the **server**, not the client.
 
 ### I have other problems not listed above!
 * Join our [discord](https://discord.gg/qYacV8KCck) for help and discussion.
